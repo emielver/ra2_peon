@@ -1,0 +1,2233 @@
+{
+  "cesp_version": "1.0",
+  "name": "ra2_peon",
+  "display_name": "Red Alert 2 Voice Lines",
+  "version": "1.0.0",
+  "language": "en",
+  "description": "Classic Red Alert 2 unit voice lines for coding feedback. From conscripts to Kirov airships, let Soviet and Allied forces narrate your coding session.",
+  "author": {
+    "name": "Emiel Verkade",
+    "github": "emielver"
+  },
+  "homepage": "https://github.com/emielver/ra2_peon",
+  "icon": "icons/pack.png",
+  "tags": [
+    "red-alert",
+    "rts",
+    "command-conquer",
+    "soviet",
+    "allied",
+    "military",
+    "gaming"
+  ],
+  "categories": {
+    "session.start": [
+      {
+        "file": "sounds/agent-ready.mp3",
+        "label": "Agent ready",
+        "sha256": "ef240614b3593622166ab330b07663b55256fbffeb7ac9241d7b9fa8ea11db66"
+      },
+      {
+        "file": "sounds/airship-ready.mp3",
+        "label": "Airship ready",
+        "sha256": "fbdd8e8130d099235cb07ed11e61431cf815ca08e0327b469ea69de244cedf1d"
+      },
+      {
+        "file": "sounds/black-eagle-reporting.mp3",
+        "label": "Black Eagle reporting",
+        "sha256": "3477c4871bad48203020ae8dab1d6440ea0274900834ba00ef6a37efb66dd6c1"
+      },
+      {
+        "file": "sounds/conscript-reporting.mp3",
+        "label": "Conscript reporting",
+        "sha256": "34642f3e426958583bd7bf14db66fdd17e3ea62ecc5dfdfaecd53a9f17390b02"
+      },
+      {
+        "file": "sounds/desolator-ready.mp3",
+        "label": "Desolator ready",
+        "sha256": "98c41de8cb951abbeb2e3480040adbf9e706536ef547a661cad5e0bd07b002b8"
+      },
+      {
+        "file": "sounds/disguise-ready.mp3",
+        "label": "Disguise ready",
+        "sha256": "0cc92079b9c4be228a2a13d468c1abb472a23741750453d1cc6bab4fc5f99586"
+      },
+      {
+        "file": "sounds/flak-trooper-reporting.mp3",
+        "label": "Flak trooper reporting",
+        "sha256": "d4aae1e848c975b32b0fd3923262ba6b6c3d68a8b583d208b3924fd95efcccc4"
+      },
+      {
+        "file": "sounds/kirov-reporting.mp3",
+        "label": "Kirov reporting",
+        "sha256": "4109b92094d352cbb7ea23b2c595cc28052ff62197fc84e00cd099ad7492d122"
+      },
+      {
+        "file": "sounds/kirov-reporting_1.mp3",
+        "label": "Kirov reporting (alternate)",
+        "sha256": "35b55248bc897510bee9f976cf9f551c271134830921f2aa8b755b6554a73db0"
+      },
+      {
+        "file": "sounds/pilot-reporting.mp3",
+        "label": "Pilot reporting",
+        "sha256": "4f132c39537dc5f982690f6be326115ca86120e035019912450859df1335ae8d"
+      },
+      {
+        "file": "sounds/psychic-ready.mp3",
+        "label": "Psychic ready",
+        "sha256": "9a3d74d7b8239327f12579abde5a487299198885ddd79940353e1982524be5ef"
+      },
+      {
+        "file": "sounds/reactor-ready.mp3",
+        "label": "Reactor ready",
+        "sha256": "6c881d867d4fa6ae4dd32e025c708b3a2adc934b46bc3b6d24170b393db504bd"
+      },
+      {
+        "file": "sounds/ready.mp3",
+        "label": "Ready",
+        "sha256": "d01a2b8c5be6a0db7b9b629ff4e9df7f33e097ed7c1b6e3f0e8288ed98001143"
+      },
+      {
+        "file": "sounds/ready_1.mp3",
+        "label": "Ready (alternate)",
+        "sha256": "3ecede8f37bd823f8b6405bbf39ecd216ae60d92d4346cef9893ca08af4568b2"
+      },
+      {
+        "file": "sounds/aircraft-reporting.mp3",
+        "label": "Aircraft reporting",
+        "sha256": "0ef019ed0519c210bc13f008510dc680be76008ff7714aed3595f52457263d6e"
+      },
+      {
+        "file": "sounds/aircraft-reporting_1.mp3",
+        "label": "Aircraft reporting (alternate)",
+        "sha256": "3ed2690c3de88f294ed2712f635927b60c8e0b493329dab2d4f003213850d5ca"
+      },
+      {
+        "file": "sounds/air-transport-ready.mp3",
+        "label": "Air transport ready",
+        "sha256": "c886e2021182a0ba58a6a4d066e358cb98e780c53780e5fc899885a93c2fc199"
+      },
+      {
+        "file": "sounds/allied-ship-reporting.mp3",
+        "label": "Allied ship reporting",
+        "sha256": "6e58ef94ffda6ae6c50af1667df8ce2421d395bc2a1981dc1482006877c5c7fd"
+      },
+      {
+        "file": "sounds/agent-in-the-field.mp3",
+        "label": "Agent in the field",
+        "sha256": "131146072dd55db19bec30bb114e9eaaf6c6c38af4385d646fbc3f59d0f2fbf8"
+      },
+      {
+        "file": "sounds/electrician-in-the-field.mp3",
+        "label": "Electrician in the field",
+        "sha256": "ea9cf9b4a214e60714b82f0e4c23799d072886324dfba5529e1523eac5b46c5d"
+      },
+      {
+        "file": "sounds/bombing-bays-ready.mp3",
+        "label": "Bombing bays ready",
+        "sha256": "8203bcdf007ff29665688273a3cc6a8d9bafe25d7a523376eb122d6c732ac025"
+      },
+      {
+        "file": "sounds/electrodes-ready.mp3",
+        "label": "Electrodes ready",
+        "sha256": "5894b7549bd6a81f27e5a28f3055894943240130d73f392eb45aed2ef20306ce"
+      },
+      {
+        "file": "sounds/a-new-comrade-joins-us.mp3",
+        "label": "A new comrade joins us",
+        "sha256": "2846eb339a1802b61f309e7f90c5a928ec7ccc504c05c178354b9f4e7579aa65"
+      },
+      {
+        "file": "sounds/ready-comrade.mp3",
+        "label": "Ready comrade",
+        "sha256": "7aa3076223f94f39f98043d7daba3484ed25f3f06b4b081ab39c862718c6935f"
+      },
+      {
+        "file": "sounds/ready-for-meltdown.mp3",
+        "label": "Ready for meltdown",
+        "sha256": "e6adbb7e57503f56cd2dfa0d2d55d232650dcfe09a8bfb49c5110771d31632cd"
+      },
+      {
+        "file": "sounds/ready-to-draw.mp3",
+        "label": "Ready to draw",
+        "sha256": "9ed3c19c9b7833817276b082abb0c24014a4320ff8819da2b58bf1887c4409f8"
+      },
+      {
+        "file": "sounds/ready-to-infiltrate.mp3",
+        "label": "Ready to infiltrate",
+        "sha256": "d10b72c149aea39caaa0213e5a5f372750208e157c8ac02bbc27dbf881c74d54"
+      },
+      {
+        "file": "sounds/ready-to-roll.mp3",
+        "label": "Ready to roll",
+        "sha256": "54ed306c7e12b9a14fd3438d5c247db4cf1e538030aa9880b4b6b4cb8f7aa6fa"
+      },
+      {
+        "file": "sounds/ready-to-soar.mp3",
+        "label": "Ready to soar",
+        "sha256": "ea87a52e6c097b1d01e1ad3d771ab7e85acdf99d44f80a0b450ad672ba18eaf5"
+      },
+      {
+        "file": "sounds/ready-to-strike.mp3",
+        "label": "Ready to strike",
+        "sha256": "5efe84c09fa3f7d2efefdd6d18b93b59c01073eb3467f6a8e7a49c3799886730"
+      },
+      {
+        "file": "sounds/seal-ready.mp3",
+        "label": "Seal ready",
+        "sha256": "a8fa487751a795b15826dc094ad2267b562ab516516893150008dc780d60fd61"
+      },
+      {
+        "file": "sounds/secret-service-here.mp3",
+        "label": "Secret service here",
+        "sha256": "493ff9fa9913c8f56f221b9957391235155b89500668205a6fb5002f7df6efa6"
+      },
+      {
+        "file": "sounds/ship-reporting.mp3",
+        "label": "Ship reporting",
+        "sha256": "ee2fc20d0f1e1ea330224a1a45df10fc2e9b70798531145b0c72d2ca94abc318"
+      },
+      {
+        "file": "sounds/sniper-ready.mp3",
+        "label": "Sniper ready",
+        "sha256": "9b6a67aae4161488920dfe3cb5b800b6085f25273679113fd86e7c319d7d7e53"
+      },
+      {
+        "file": "sounds/tesla-suit-ready.mp3",
+        "label": "Tesla suit ready",
+        "sha256": "1d7c23113ac24daf558be57dfa598391601ec3ef47d7218b15660fcc801b8e5e"
+      },
+      {
+        "file": "sounds/tools-ready.mp3",
+        "label": "Tools ready",
+        "sha256": "c7f05c8ae52716bdbb0f18eba9656093daeb873be8ee89b8408c3901469efed3"
+      },
+      {
+        "file": "sounds/unit-reporting.mp3",
+        "label": "Unit reporting",
+        "sha256": "12df7943902c85980b9c30f591bc0774fc77d30c60521bfce1018ad5bd101ee5"
+      },
+      {
+        "file": "sounds/vehicle-ready.mp3",
+        "label": "Vehicle ready",
+        "sha256": "80705232a5dcfcdbc9f97fa77b0ee9e7cae62e7a3e14b3f97786c59925dbb975"
+      },
+      {
+        "file": "sounds/vessel-ready.mp3",
+        "label": "Vessel ready",
+        "sha256": "15c3a8c105c32e97c9dda094b8cc7581ab6fc12e54d986dc8d523a2223c0c4f8"
+      },
+      {
+        "file": "sounds/weapon-ready.mp3",
+        "label": "Weapon ready",
+        "sha256": "025bbd030e04cb65ec2a5b1ec649a93c9e5ca86afa9e205838080672a52a63d1"
+      }
+    ],
+    "task.acknowledge": [
+      {
+        "file": "sounds/acknowledged.mp3",
+        "label": "Acknowledged",
+        "sha256": "ab34f3d1a3485fdcf8362423a2ed770d715fab8906b64011c137ea51eefc58bf"
+      },
+      {
+        "file": "sounds/all-right.mp3",
+        "label": "All right",
+        "sha256": "59a4ea78115ce713d670ad27da30efbf99f3db91a2f5a59eb4ea1dd2d492edce"
+      },
+      {
+        "file": "sounds/anytime-boss.mp3",
+        "label": "Anytime boss",
+        "sha256": "7269ba2a410c528d46427f21287bfbd6570ea8c19f185df19041a0f496548fb7"
+      },
+      {
+        "file": "sounds/as-you-wish.mp3",
+        "label": "As you wish",
+        "sha256": "5252a624b8fc11eab8fd7928b32d88cbddbe861c9ad6d73ed23576bfeb1c5289"
+      },
+      {
+        "file": "sounds/assignment-received.mp3",
+        "label": "Assignment received",
+        "sha256": "9cb66db48a306427a0c8b0ed9f06a5fb1f33d17e88093d82af1478c7835ad928"
+      },
+      {
+        "file": "sounds/assignment-sir.mp3",
+        "label": "Assignment sir",
+        "sha256": "610e5caf98be8d60f56f6d936d2ced474f56064a0ae4fba08f931866444ed163"
+      },
+      {
+        "file": "sounds/at-your-service.mp3",
+        "label": "At your service",
+        "sha256": "d45ce060e9c2dd5b7c079bf70002088276c64fbc7aaa5a72d3198735544499a5"
+      },
+      {
+        "file": "sounds/aye-commander.mp3",
+        "label": "Aye commander",
+        "sha256": "aa71402bc99940d8075ea4f31fad676d3975404e77958f172ec8d4da8775a242"
+      },
+      {
+        "file": "sounds/can-do.mp3",
+        "label": "Can do",
+        "sha256": "c2ef764d34bc238a07982b5d916cd61310e48d65d854da1556d7ac7eb576ce2d"
+      },
+      {
+        "file": "sounds/captain-confirming.mp3",
+        "label": "Captain confirming",
+        "sha256": "d8005f0eb3bda0b9ab57bcb7a18188d03ca927f5d0a99df5370030011bf5a8fc"
+      },
+      {
+        "file": "sounds/command-received.mp3",
+        "label": "Command received",
+        "sha256": "96dd338cf58593d537bb67308779c18678b3ca07829d173514879a983df0078b"
+      },
+      {
+        "file": "sounds/comrade.mp3",
+        "label": "Comrade",
+        "sha256": "a0a19f4d8ad118f8fd48c50c33b2a0d034445277754c33eb7b3d817fb1d32387"
+      },
+      {
+        "file": "sounds/commander.mp3",
+        "label": "Commander",
+        "sha256": "e482dcc1b80af178dfd56c68b8c87ccdac5b0fd84e9f74d7368af126463d7d14"
+      },
+      {
+        "file": "sounds/da.mp3",
+        "label": "Da",
+        "sha256": "650e43c5c148a03b5ea68b5d79fe3f1ad9aa2e2fb0eaa33b6f9485fa66d17c9e"
+      },
+      {
+        "file": "sounds/da-russian-yes.mp3",
+        "label": "Da (Russian yes)",
+        "sha256": "444f3f04b50ae65e1ab2e39bf155310da44dcea499ffa406d8250ad7e3108484"
+      },
+      {
+        "file": "sounds/got-it.mp3",
+        "label": "Got it",
+        "sha256": "74c885483302a0e3b2f2ba4f4912f1997ea1cb37ac71c13d72efb6ed27056ff3"
+      },
+      {
+        "file": "sounds/gotcha.mp3",
+        "label": "Gotcha",
+        "sha256": "8565391846d0c9f65bb3fecf36193912a081d7947e0791a60b3bd4d3d5c4146f"
+      },
+      {
+        "file": "sounds/good-to-go.mp3",
+        "label": "Good to go",
+        "sha256": "83a507bba32f8744d6af3a1eaae3b265b67e0c082fa48b99b353c648c1c8e62d"
+      },
+      {
+        "file": "sounds/hoo-rah.mp3",
+        "label": "Hoo-rah",
+        "sha256": "26435065ab4b1ce4bb936db48d17d46d0aa88f5572952a716dc768b9bfe612fa"
+      },
+      {
+        "file": "sounds/i-hear-and-obey.mp3",
+        "label": "I hear and obey",
+        "sha256": "5b9d0b669aa3d3a941501e7d559175a8c8ebdb6653f4b38846b1fc757b1a483a"
+      },
+      {
+        "file": "sounds/i-ll-do-it.mp3",
+        "label": "I'll do it",
+        "sha256": "9b055627f35d8728696de91008265ecb5075d0370307db9bf43724651fca630b"
+      },
+      {
+        "file": "sounds/i-m-on-it.mp3",
+        "label": "I'm on it",
+        "sha256": "378e163b0306365e5973a8a468ab5b57aa7ee2b267e78137b01b6e261eaf9778"
+      },
+      {
+        "file": "sounds/i-m-your-man.mp3",
+        "label": "I'm your man",
+        "sha256": "14d2c925490468683412d1fc8368b7346e782ad137c9850caa83065c47a1853a"
+      },
+      {
+        "file": "sounds/i-will-do-as-you-say.mp3",
+        "label": "I will do as you say",
+        "sha256": "1d22292dce6ae376ba55aafdb8923044c4f74551198eab527ffadefc8d4eb65b"
+      },
+      {
+        "file": "sounds/if-i-must.mp3",
+        "label": "If I must",
+        "sha256": "46a35cd5bf5ff26943745180ad990729a266eab0c96b936f6c03c7e7b6c1a60a"
+      },
+      {
+        "file": "sounds/if-you-say-so.mp3",
+        "label": "If you say so",
+        "sha256": "f78294a1e48fac616ddd8fb66d744d696ea10edd36ce0f0ff114866d902df2ed"
+      },
+      {
+        "file": "sounds/indeed.mp3",
+        "label": "Indeed",
+        "sha256": "c19db54ff1b1d499137b50c829c63681bd666176d8a863228c7c0ee18e5368cd"
+      },
+      {
+        "file": "sounds/it-is-my-duty.mp3",
+        "label": "It is my duty",
+        "sha256": "c46ed54022f656380008c5785e1da7686af178fe023e22da43bb4cf4491b97d0"
+      },
+      {
+        "file": "sounds/let-s-do-it.mp3",
+        "label": "Let's do it",
+        "sha256": "f304ca4fdd0c3b01d5ed20b98f61bef836fcef1f7998a5f6fe6fe53411313cde"
+      },
+      {
+        "file": "sounds/locked-and-loaded.mp3",
+        "label": "Locked and loaded",
+        "sha256": "16dbe8d41efb713b94ad8e7b9a780da5da50a34e19ec09dcbcc83cffd8194f29"
+      },
+      {
+        "file": "sounds/my-command-is-your-wish.mp3",
+        "label": "My command is your wish",
+        "sha256": "78fac0504969d39c800efec5b496de03a017d5775a3db236d9e588efd828f257"
+      },
+      {
+        "file": "sounds/ok.mp3",
+        "label": "OK",
+        "sha256": "87d253a4317423f44f8579713859a43213e42cee77fa0060c4101c9c34d806d9"
+      },
+      {
+        "file": "sounds/order-received.mp3",
+        "label": "Order received",
+        "sha256": "90293bf9ee62809f90e62ff524f11c07fbe752fe21bb92c113c4459f283a120f"
+      },
+      {
+        "file": "sounds/outstanding.mp3",
+        "label": "Outstanding",
+        "sha256": "929525fee6a4ef8260d7f7ce31fdaf0ba28a83bc132b9ecbc818a71bd2b0f708"
+      },
+      {
+        "file": "sounds/yes-commander.mp3",
+        "label": "Yes commander",
+        "sha256": "559a30f10eacfc0297632c0edb09a9560e9baa975777465ee727370a7c62b972"
+      },
+      {
+        "file": "sounds/yes-sir.mp3",
+        "label": "Yes sir",
+        "sha256": "8578684821e8632d2ddc95345ac6f7e0b00e9fe8c2faeac2db884f40d82d0e8b"
+      },
+      {
+        "file": "sounds/you-got-it.mp3",
+        "label": "You got it",
+        "sha256": "bd4d934df00edd7dc9c785c0172d15d4b1f996b1896a49a807cd0a7debd33269"
+      },
+      {
+        "file": "sounds/for-mother-russia.mp3",
+        "label": "For mother Russia",
+        "sha256": "c62fe1cd6691d911f0f6054a4fe419a6335e83470bf841da5c205b308ec8c62e"
+      },
+      {
+        "file": "sounds/for-romanov.mp3",
+        "label": "For Romanov",
+        "sha256": "fd48c2379720628459a083cac477bc972822b07452f229c11116b092f0c92573"
+      },
+      {
+        "file": "sounds/for-the-republic.mp3",
+        "label": "For the republic",
+        "sha256": "f203319691793e78698e346f9fb445ece4dc94e7137716f8e661ea1a9b7988c4"
+      },
+      {
+        "file": "sounds/for-the-union.mp3",
+        "label": "For the union",
+        "sha256": "8bf0f825eb8fe5d5a72b58d24d43a7fe5384290fdd410158d674f3f62275ce5e"
+      },
+      {
+        "file": "sounds/for-home-country.mp3",
+        "label": "For home country",
+        "sha256": "b87cc823e54ea064b4225b5fc78d071703515ab71fad197dc3c219b8d8b985a1"
+      },
+      {
+        "file": "sounds/for-my-people.mp3",
+        "label": "For my people",
+        "sha256": "5d72aa238adc253841f5c751299ee68223c060c20ab490e30255d6125a970797"
+      },
+      {
+        "file": "sounds/for-the-common-good.mp3",
+        "label": "For the common good",
+        "sha256": "a67df86c1ab07addac70899d4f238fa0958a5021f82d0ff579b7817f7eafae4a"
+      },
+      {
+        "file": "sounds/all-fired-up.mp3",
+        "label": "All fired up",
+        "sha256": "478ece5ab89eab3eb36ee746cf6bb0b178551df877608e4ea9e1ad6e8b1a6d22"
+      },
+      {
+        "file": "sounds/all-fired-up_1.mp3",
+        "label": "All fired up (alternate)",
+        "sha256": "478ece5ab89eab3eb36ee746cf6bb0b178551df877608e4ea9e1ad6e8b1a6d22"
+      },
+      {
+        "file": "sounds/battle-stations.mp3",
+        "label": "Battle stations",
+        "sha256": "74162dae3af72ca8ab796f8459eeadb247971fa1e57b1926cf5e3912c1c0b390"
+      },
+      {
+        "file": "sounds/bombardiers-to-your-stations.mp3",
+        "label": "Bombardiers to your stations",
+        "sha256": "d32bda406c2a4c1cb95d03d5579d14df2b52c7a1b25d0430be011eaaa78233fa"
+      },
+      {
+        "file": "sounds/captain-on-the-bridge.mp3",
+        "label": "Captain on the bridge",
+        "sha256": "f12fedf11e6b4ed7b40bd80e6555d8d1f2e8c29cc9686dd4ef974118cb4334d3"
+      },
+      {
+        "file": "sounds/fuel-tanks-are-filled.mp3",
+        "label": "Fuel tanks are filled",
+        "sha256": "00c627a038175fd502116d013b8fc055cd44f4fecd3b5760bb2c0fcc665c0a2c"
+      },
+      {
+        "file": "sounds/gunner-in-position.mp3",
+        "label": "Gunner in position",
+        "sha256": "a39c83210ea846446cff72e387f123f6fa0779aee8651100ef10e51e555e321d"
+      },
+      {
+        "file": "sounds/helium-mix-optimal.mp3",
+        "label": "Helium mix optimal",
+        "sha256": "6322047235369e53a0e69da1a03d2c0f03e5b68315f11e17fae06dd27d392d85"
+      },
+      {
+        "file": "sounds/high-speed-low-drag.mp3",
+        "label": "High speed, low drag",
+        "sha256": "d6ca6434221fa82edcc28bc3aedaa93f455ffaf5e287669dfd0042c34afcba27"
+      },
+      {
+        "file": "sounds/i-am-prepared-to-die.mp3",
+        "label": "I am prepared to die",
+        "sha256": "746220b3f680f0adbe7afa8614edf95239dcd2fe3234bb1213aaf6b8e113128b"
+      },
+      {
+        "file": "sounds/i-ll-take-the-bullet.mp3",
+        "label": "I'll take the bullet",
+        "sha256": "d75e034e0a8fc7abbd45b08ad0c393d90a85c60115876ee74c26101c5efa58ab"
+      },
+      {
+        "file": "sounds/i-ll-take-the-high-road.mp3",
+        "label": "I'll take the high road",
+        "sha256": "6e35dd53250963a5526047063fd12afa7c2936ac3590cf302da136780eb06f83"
+      },
+      {
+        "file": "sounds/i-shall-avenge-us.mp3",
+        "label": "I shall avenge us",
+        "sha256": "981c45f40fefc3a5c531b3b69a461bfd04300c33beff5d002a8c8b5fde585720"
+      },
+      {
+        "file": "sounds/instruments-locked-on.mp3",
+        "label": "Instruments locked on",
+        "sha256": "299ed9dbb8c8ee5d53e8be4a93635ec512619145ce5e418a9e1eb81d886e5213"
+      },
+      {
+        "file": "sounds/korea-s-finest.mp3",
+        "label": "Korea's finest",
+        "sha256": "474d282a264686a978b3b82e34ea21896f82b8e8239022d597594c81f24b87d7"
+      },
+      {
+        "file": "sounds/2000-volts-coming-up.mp3",
+        "label": "2000 volts coming up",
+        "sha256": "07117421fa717d672970020a10771996e2048047927d5739b16cb10a39b0c275"
+      },
+      {
+        "file": "sounds/da_1.mp3",
+        "label": "Da (alternate 2)",
+        "sha256": "4376d3eb5d8e99c8d21686397fe675716f146062759c77b47e9539d6ab277805"
+      },
+      {
+        "file": "sounds/right-away-sir.mp3",
+        "label": "Right away sir",
+        "sha256": "73675c8e18b22e737f5767643317a95db7cfc909872f8357a4285f0b850ac2f3"
+      },
+      {
+        "file": "sounds/rubber-shoes-in-motion.mp3",
+        "label": "Rubber shoes in motion",
+        "sha256": "ee5ffab5ca431b79ddc45b5f433da5ea0869f4af45738ef94fdb259a40cc55ed"
+      },
+      {
+        "file": "sounds/safety-first-sir.mp3",
+        "label": "Safety first sir",
+        "sha256": "bf345d028a0bba68a96f7f7867d78eaaf4b212d77a022bdd976114fc047ab087"
+      },
+      {
+        "file": "sounds/sir-yes-sir.mp3",
+        "label": "Sir yes sir",
+        "sha256": "d1215fcfbce508ce5dfa7219db62f19e08e1d08425dbe147177f881d78277693"
+      },
+      {
+        "file": "sounds/squared-away-sir.mp3",
+        "label": "Squared away sir",
+        "sha256": "b82bdfcfe00b24dc3608be1ab9ce6de78bace9e52ec5cdaeceb26bcc5cb92b4e"
+      },
+      {
+        "file": "sounds/standing-by.mp3",
+        "label": "Standing by",
+        "sha256": "65df62ede70a2c200362b694add64fa08d6187043b93324a10cf5eb822d95c0e"
+      },
+      {
+        "file": "sounds/standing-by_1.mp3",
+        "label": "Standing by (alternate)",
+        "sha256": "d55b03c89dca8f15c0c75c308f4e4fd45eeaf01a90bede755d8c640dabd62224"
+      },
+      {
+        "file": "sounds/tell-me-your-wish.mp3",
+        "label": "Tell me your wish",
+        "sha256": "fd42f8b8729ccb3b58b275eda2a81a6837acdd2e55015567b9c98c6478c3f191"
+      },
+      {
+        "file": "sounds/thoughts-received.mp3",
+        "label": "Thoughts received",
+        "sha256": "e7415d0189c60c6f97a9ac8931204211b6a61d77a5a2cadc02d377280719af1c"
+      },
+      {
+        "file": "sounds/vamos-muchachos.mp3",
+        "label": "Vamos muchachos",
+        "sha256": "456334e6954dd8aa9b1d12eed12ad0f7a47892b41f39925a6a4c4554f358d0fe"
+      },
+      {
+        "file": "sounds/wilco.mp3",
+        "label": "Wilco",
+        "sha256": "63c09d914d15fe44fc29004d22df267ac5f2361bac3c885f6230427efde65705"
+      },
+      {
+        "file": "sounds/yeah.mp3",
+        "label": "Yeah",
+        "sha256": "6a12ee53e4fc10862492e51b9248ffd2e55944805e7b713a50dce888a66da448"
+      },
+      {
+        "file": "sounds/yeah_1.mp3",
+        "label": "Yeah (alternate 1)",
+        "sha256": "9b33290f4ea203065e43b023481f214bb9f69f75e9c0b8602eec593f623cceaa"
+      },
+      {
+        "file": "sounds/yeah_2.mp3",
+        "label": "Yeah (alternate 2)",
+        "sha256": "c7bd5934bfa3546df9495f167b1522c0200789038e75811cd1b8170f611bdf72"
+      },
+      {
+        "file": "sounds/yeah-baby.mp3",
+        "label": "Yeah baby",
+        "sha256": "be5393b4f815b89510e486d6412d7216ac3bfd3c27298588a5c3ee3bc3a46fb4"
+      },
+      {
+        "file": "sounds/yeah-ha.mp3",
+        "label": "Yeah-ha",
+        "sha256": "25e98e03227009774616f90638a5e63f440374158fd3605fbef39c004641237a"
+      },
+      {
+        "file": "sounds/yes.mp3",
+        "label": "Yes",
+        "sha256": "fe75247d8455323f1fc96acddb9239e512ed8227477218682eaed87658783eec"
+      },
+      {
+        "file": "sounds/yes_1.mp3",
+        "label": "Yes (alternate)",
+        "sha256": "4d424dc1bb8d1ce4539db2bfd80042176c8ba8bba98d84323f9b7855c5256f0c"
+      },
+      {
+        "file": "sounds/yes-commander_1.mp3",
+        "label": "Yes commander (alternate 1)",
+        "sha256": "3c255cc7b11b7f253f64339d8ff808f0fd144d42e4f5ccc2035ab2627dfd533a"
+      },
+      {
+        "file": "sounds/yes-commander_2.mp3",
+        "label": "Yes commander (alternate 2)",
+        "sha256": "405e13da67cd4dc82405d28412581039564a6daa197cc6fc26ee109cee97c212"
+      },
+      {
+        "file": "sounds/yes-commander_3.mp3",
+        "label": "Yes commander (alternate 3)",
+        "sha256": "542518595e4f469b6f784ff04ff2a4275c94d2b3f1dda187e9fa5dd280301fbc"
+      },
+      {
+        "file": "sounds/yes-comrade.mp3",
+        "label": "Yes comrade",
+        "sha256": "e7f72d7192be726af26325b9c4b0ab8113802e93f636143894ae7e27fe0f2102"
+      },
+      {
+        "file": "sounds/yes-of-course.mp3",
+        "label": "Yes of course",
+        "sha256": "fcb4a3346a573f1ab73c6ce2077123645a8f5e1747eeab1459c910d3db2b10d0"
+      },
+      {
+        "file": "sounds/yes-sir_1.mp3",
+        "label": "Yes sir (alternate)",
+        "sha256": "afbd0afa92b24961f233e940822ba7d2cd5af4582a04689cd220e0e76796a514"
+      },
+      {
+        "file": "sounds/you-bet.mp3",
+        "label": "You bet",
+        "sha256": "a1a5b7961e19d7a1f47bcca45815df32906b25e2821855cc9ea67a13f641f298"
+      },
+      {
+        "file": "sounds/your-wish.mp3",
+        "label": "Your wish",
+        "sha256": "a8eeeae674202cb61701ded7a157e9f1b2fb1427ff00fcbf80aca8653eba0fe1"
+      }
+    ],
+    "task.progress": [
+      {
+        "file": "sounds/moving.mp3",
+        "label": "Moving",
+        "sha256": "134ba3d07365a692a21ab7cd981e1df649a994ec56cf8129a99733d7a6944cd9"
+      },
+      {
+        "file": "sounds/moving_1.mp3",
+        "label": "Moving (alternate 1)",
+        "sha256": "33a2831f00ae8bdf0a0f79923dc43a2c0e6f4056bf61cf38b43e4183eb5e47d6"
+      },
+      {
+        "file": "sounds/moving_2.mp3",
+        "label": "Moving (alternate 2)",
+        "sha256": "4d5548f51bc915fbf17a2c22caf744da4daa6323c452f1e24f48c387dca2578b"
+      },
+      {
+        "file": "sounds/moving-out.mp3",
+        "label": "Moving out",
+        "sha256": "eb58a5f24d2735449dd68e43c0ed71207255ae45f66a2e6410acdba19917a771"
+      },
+      {
+        "file": "sounds/moving-out_1.mp3",
+        "label": "Moving out (alternate 1)",
+        "sha256": "75f13e2f0fd785b3214b3017ef66510bb0ef34e8f43c8ad0a464fef1f8b5ab65"
+      },
+      {
+        "file": "sounds/moving-out_2.mp3",
+        "label": "Moving out (alternate 2)",
+        "sha256": "8cdce86a504ab13237338740b8b7893a100f99c65408a592e1f422954bae0944"
+      },
+      {
+        "file": "sounds/moving-out-boss.mp3",
+        "label": "Moving out boss",
+        "sha256": "e78edf916165cc389c1e8c97397b09f72a129cec5467b983b43fae2e29c6e379"
+      },
+      {
+        "file": "sounds/movin-out.mp3",
+        "label": "Movin' out",
+        "sha256": "5b34045195b254643000b8a94df6a6454d06c0ed128d9d06d9bca4a2383fd6cd"
+      },
+      {
+        "file": "sounds/on-my-way.mp3",
+        "label": "On my way",
+        "sha256": "eab4213bd398545265b68dc691624c0277708f26848c918f8d2ea3d47689b027"
+      },
+      {
+        "file": "sounds/on-my-way_1.mp3",
+        "label": "On my way (alternate 1)",
+        "sha256": "d91f9ffb3b772002ef5cc31374ddfb52bf999b5bb0ad0690ff8a42591942203d"
+      },
+      {
+        "file": "sounds/on-my-way_2.mp3",
+        "label": "On my way (alternate 2)",
+        "sha256": "0e0cc2128d35609254c980d11570d4142978fbac690edcd22ce01976c21c1c6d"
+      },
+      {
+        "file": "sounds/on-my-way_3.mp3",
+        "label": "On my way (alternate 3)",
+        "sha256": "9b7bbe7b6019243f260c103edc386876f2f3e37fe86bc3b3aad72efade3d2baf"
+      },
+      {
+        "file": "sounds/on-our-way-sir.mp3",
+        "label": "On our way sir",
+        "sha256": "e1dea6eaaeba195ba2e8308cb61daebdc0174ccc270df7d44191bf20ecc5e45f"
+      },
+      {
+        "file": "sounds/on-the-move.mp3",
+        "label": "On the move",
+        "sha256": "5b4f3ea8e1c8f74115affc70e3bc94c73997d3a785989b3be6c5937d014f36aa"
+      },
+      {
+        "file": "sounds/attacking.mp3",
+        "label": "Attacking",
+        "sha256": "79086879c5779160752839b5ab6d07b3bcca108d730c749ca08d4d377e06d784"
+      },
+      {
+        "file": "sounds/attacking_1.mp3",
+        "label": "Attacking (alternate 1)",
+        "sha256": "630a06976d7506ea0d6c58ca1601514fed513bdb2332a0c7277781f1b29ebb7d"
+      },
+      {
+        "file": "sounds/attacking_2.mp3",
+        "label": "Attacking (alternate 2)",
+        "sha256": "b02779c6c5281e30f814f7cffbc0de518f5c3d63598597572704e45c9771b8f2"
+      },
+      {
+        "file": "sounds/attacking_3.mp3",
+        "label": "Attacking (alternate 3)",
+        "sha256": "58b422b2320b7dbed3989b8261100363959ba3577c81297fe7b07c3cbf1041aa"
+      },
+      {
+        "file": "sounds/bearing-set.mp3",
+        "label": "Bearing set",
+        "sha256": "f5e7c244eee7f2802c559b9e6abb3732f0b3f89bc2b6c9f13cf2c0414a4621d0"
+      },
+      {
+        "file": "sounds/bound-forward.mp3",
+        "label": "Bound forward",
+        "sha256": "3e005d88fd505aaa1da0ec8935d3cd44e1490e11c27132fca22e40444ad32987"
+      },
+      {
+        "file": "sounds/calibrating-airspeed.mp3",
+        "label": "Calibrating airspeed",
+        "sha256": "6f25a69fbe8f284740566227920a24d4e1e4f4dca27c962390e1d69ab60bb4d0"
+      },
+      {
+        "file": "sounds/changing-position.mp3",
+        "label": "Changing position",
+        "sha256": "075bc5525f28d1bf3c88a49ea8967e5565202e0a7d7d8253b920166e79de3b32"
+      },
+      {
+        "file": "sounds/changing-vector.mp3",
+        "label": "Changing vector",
+        "sha256": "cf015b0f4c9e6a35646ede91de30e61bed952213c64cb6e3f5362661b97ab739"
+      },
+      {
+        "file": "sounds/clearing-a-path.mp3",
+        "label": "Clearing a path",
+        "sha256": "a2b6fb94bf29933274826643f4399e5bd22becbaf90a230d74c8d0588d9166e1"
+      },
+      {
+        "file": "sounds/closing-in.mp3",
+        "label": "Closing in",
+        "sha256": "7fd0026ee516890c7feb5011c09c6c9a60c64098641949da599bf7771fcd6bd9"
+      },
+      {
+        "file": "sounds/closing-on-target.mp3",
+        "label": "Closing on target",
+        "sha256": "e858cfcd59ed97526c164051622586cc7ddd24f1e050941344c0c9a407715c36"
+      },
+      {
+        "file": "sounds/commencing-assault.mp3",
+        "label": "Commencing assault",
+        "sha256": "ac8e9a0c13368368b4ab86215a5f2dbccd4eab3ad2b11ad89fdd1040be61ca3f"
+      },
+      {
+        "file": "sounds/course-set.mp3",
+        "label": "Course set",
+        "sha256": "2015c1f9827e81b31724c3f4221ee4bf77a3bd3bd4dfc783483ef69a4cebf9ec"
+      },
+      {
+        "file": "sounds/destination.mp3",
+        "label": "Destination",
+        "sha256": "7fe32d7abe98bcdf3dd4e8f3f7f955302094b7495dd5534b82e266c3e3c48fcf"
+      },
+      {
+        "file": "sounds/destination-commander.mp3",
+        "label": "Destination commander",
+        "sha256": "2ba5abdb5db1a21461f3ca65fa05785402ec4ad77e24730c4f085efbc47d586b"
+      },
+      {
+        "file": "sounds/double-time.mp3",
+        "label": "Double time",
+        "sha256": "d1cc3c6809deced23701246a1e977defb2c9c8edb4952c6999c335319d57e512"
+      },
+      {
+        "file": "sounds/driver-up.mp3",
+        "label": "Driver up",
+        "sha256": "c6f858bde7941f58ecf0d2d581dab5151605f13b4a470bfa1aebab80a1e14e09"
+      },
+      {
+        "file": "sounds/engines-engaged.mp3",
+        "label": "Engines engaged",
+        "sha256": "72ef3a9d963b419380115413c7c2cb46739412ba8697f52c618337a486eeed74"
+      },
+      {
+        "file": "sounds/executing-assignment.mp3",
+        "label": "Executing assignment",
+        "sha256": "6fce1cbbc10813c180717f84c76f6b7f179bb721029c28430cc30f2c691acea5"
+      },
+      {
+        "file": "sounds/fire-at-will.mp3",
+        "label": "Fire at will",
+        "sha256": "75577de593cf5096a1c0e42eca4391cb6241bfba3a57ee34f0f2f411932d62b5"
+      },
+      {
+        "file": "sounds/firing.mp3",
+        "label": "Firing",
+        "sha256": "606ea1e0ec521a6e909b3ac63bc74493321ed54bd94579fe748a717080d36f48"
+      },
+      {
+        "file": "sounds/going-to-source.mp3",
+        "label": "Going to source",
+        "sha256": "cc7a2b7d8b47f266be690c589857c00eb1ceaf56da3b7512d7a2c15c30b82e7b"
+      },
+      {
+        "file": "sounds/hittin-the-trail.mp3",
+        "label": "Hittin' the trail",
+        "sha256": "d2b2f9e11546bcce5e36b64feedd2c21d5a0e6f6a79905d938d32d23a941334d"
+      },
+      {
+        "file": "sounds/i-am-going.mp3",
+        "label": "I am going",
+        "sha256": "f8c21e58e31c1ebe1c4203723a7d99d21a153102de26e19babd11fc867788773"
+      },
+      {
+        "file": "sounds/i-go-freely.mp3",
+        "label": "I go freely",
+        "sha256": "2780d05ea36531bb41801ee563aad04796611b7fb0e13669cd79d920a20cee77"
+      },
+      {
+        "file": "sounds/i-m-going.mp3",
+        "label": "I'm going",
+        "sha256": "275f55cd0f67f48b69bafac28ba22f3171b8b174beaf6ac9dfae6c8027ccabfc"
+      },
+      {
+        "file": "sounds/i-m-going_1.mp3",
+        "label": "I'm going (alternate 1)",
+        "sha256": "b7e870a2f994c117de734ffc4fde5dec5541aff7f4cda722aefc40914949bccf"
+      },
+      {
+        "file": "sounds/i-m-going_2.mp3",
+        "label": "I'm going (alternate 2)",
+        "sha256": "c691622368bc00acdec96a462f7cb0b04f9c95a89de5338b2bc36e0f7ec2b5d1"
+      },
+      {
+        "file": "sounds/i-m-gone.mp3",
+        "label": "I'm gone",
+        "sha256": "7e807dd2078b92308071c4f5987e8d441f8b4efe00308b785aafe2e03a4cb49f"
+      },
+      {
+        "file": "sounds/i-m-there.mp3",
+        "label": "I'm there",
+        "sha256": "9ceb199a21fc0220d37917b2abffe7ea325bc60b5967c96dba595a12e67217a4"
+      },
+      {
+        "file": "sounds/i-will-go.mp3",
+        "label": "I will go",
+        "sha256": "d6379c14103c21ca2176d590cc9aa80ed656a92a9de11735154df27a4cf78ff5"
+      },
+      {
+        "file": "sounds/igniting-boosters.mp3",
+        "label": "Igniting boosters",
+        "sha256": "0ae8bbe40620ec546ed759607c47424dfd810a94270e1f86cc6b6ac86c0793e7"
+      },
+      {
+        "file": "sounds/in-transit.mp3",
+        "label": "In transit",
+        "sha256": "b18981d8b7fa7a22e18fcc5c8d7507b4b720e66425263ddb4dd79055f6be92f7"
+      },
+      {
+        "file": "sounds/let-s-go.mp3",
+        "label": "Let's go",
+        "sha256": "eb4c0a5edf811924e3199c70ab727860b0bfc4d6f843d44c0e614aeb5353fde6"
+      },
+      {
+        "file": "sounds/let-s-mosey.mp3",
+        "label": "Let's mosey",
+        "sha256": "3b0163666bdb4355e3bff45bb3e8ac77b301c02b00fa9e2ac4ca1fcc0d5ecb28"
+      },
+      {
+        "file": "sounds/like-the-wind.mp3",
+        "label": "Like the wind",
+        "sha256": "a5c73fd6cc8cc85a58fe90ed64fb287eb80543b2b8fa829c72559ffdf419f136"
+      },
+      {
+        "file": "sounds/location-confirmed.mp3",
+        "label": "Location confirmed",
+        "sha256": "bba5da7ab602512763d04623a1462a63036dcc1e92d137ece1cb8fa74c447258"
+      },
+      {
+        "file": "sounds/main-engines-engaged.mp3",
+        "label": "Main engines engaged",
+        "sha256": "3233e8358098ffae889ed385591ae0b3696c9c2e5e761c8726f8e0298767cbbc"
+      },
+      {
+        "file": "sounds/maneuver-props-engaged.mp3",
+        "label": "Maneuver props engaged",
+        "sha256": "b10ca621bb86a899769b6a69f8ad804d373e160f1d6c3fa3a9c451f32050b510"
+      },
+      {
+        "file": "sounds/maneuvers-in-progress.mp3",
+        "label": "Maneuvers in progress",
+        "sha256": "08ee256f91a150c602f36535dd20569e09b250c54385a3a220a562c91e307d54"
+      },
+      {
+        "file": "sounds/navigating.mp3",
+        "label": "Navigating",
+        "sha256": "314f7c45b182851be156eceb26d79b1495a36343efd4b3658e987b0f9e78840b"
+      },
+      {
+        "file": "sounds/navigation-systems-ready.mp3",
+        "label": "Navigation systems ready",
+        "sha256": "b290a9224ab823c1879499617b01275dcc49176182407c57262c3252c28a44cd"
+      },
+      {
+        "file": "sounds/operation-underway.mp3",
+        "label": "Operation underway",
+        "sha256": "87b1a18301cf85a1994869f88394647526261299d2473451dd881c83462c9aa7"
+      },
+      {
+        "file": "sounds/pick-em-up-set-em-down.mp3",
+        "label": "Pick 'em up, set 'em down",
+        "sha256": "b8bac44e3e9fbc356268705ba70dd53a0023be6fd458a836ffb8638718793651"
+      },
+      {
+        "file": "sounds/proceeding-to-vantage-point.mp3",
+        "label": "Proceeding to vantage point",
+        "sha256": "02fbc7a960d6dd896d767375c66dc9d28d50e99cb1d0fb004592a4fd46ed31d3"
+      },
+      {
+        "file": "sounds/pushing-away.mp3",
+        "label": "Pushing away",
+        "sha256": "56a16173c0714a1d9de82ba6a27c8d1992a5c3f13597c2ce19fe39d7c8a5a2e2"
+      },
+      {
+        "file": "sounds/target-acquired.mp3",
+        "label": "Target acquired",
+        "sha256": "31ec57dfee39aeb740b9f9bb66af05908ef542c86b03597bfd5bcf2726b61c4f"
+      },
+      {
+        "file": "sounds/vehicle-reporting.mp3",
+        "label": "Vehicle reporting",
+        "sha256": "2a050465e1436623feef6c79d945576b662d31b84c90ae00f74e1064a7275bc3"
+      },
+      {
+        "file": "sounds/analyzing-schematics.mp3",
+        "label": "Analyzing schematics",
+        "sha256": "d9b467e617532145d5aa1ecf3bc19f61186fa622087d4b61b97ba1f81e088466"
+      },
+      {
+        "file": "sounds/analyzing-schematics_1.mp3",
+        "label": "Analyzing schematics (alternate)",
+        "sha256": "d9b467e617532145d5aa1ecf3bc19f61186fa622087d4b61b97ba1f81e088466"
+      },
+      {
+        "file": "sounds/checking-connection.mp3",
+        "label": "Checking connection",
+        "sha256": "081ad3bbf0c3eb2c436e78ddbda2d9011d181db78c18c2834ab6f904427d3f67"
+      },
+      {
+        "file": "sounds/checking-designs.mp3",
+        "label": "Checking designs",
+        "sha256": "d8dfbd0185b4109558e4f2792c3925d966fbfcf3592afcc82e9c4068ba27cf17"
+      },
+      {
+        "file": "sounds/examining-diagrams.mp3",
+        "label": "Examining diagrams",
+        "sha256": "c3cd1851295084387b8a37bda0d33845bdaabdf15d28b3cf3031bd9ce80b3324"
+      },
+      {
+        "file": "sounds/engineering.mp3",
+        "label": "Engineering",
+        "sha256": "0f30eb2dcc9d041e6537e8564d4ee2dcbb1899c7cfc9322bc1c2592dcb12b47d"
+      },
+      {
+        "file": "sounds/engineering_1.mp3",
+        "label": "Engineering (alternate)",
+        "sha256": "8f277750fcf42993e8904de3caadae356f1b6fc8344b60326010367e6efac14d"
+      },
+      {
+        "file": "sounds/obtaining-intelligence.mp3",
+        "label": "Obtaining intelligence",
+        "sha256": "e4cd4927f0f1f9a8be64b84d41f5a0aa7a854604faa4af525be11846fcda401a"
+      },
+      {
+        "file": "sounds/already-there.mp3",
+        "label": "Already there",
+        "sha256": "e938891bc181630096c289da1c6ad947dbd13b6253f5aa75fb38d0e77b46cc37"
+      },
+      {
+        "file": "sounds/charging-up.mp3",
+        "label": "Charging up",
+        "sha256": "1cf3eb1c829f848c5904830e6c68108140df761a0356f132ef56e7c6c3e5d7a6"
+      },
+      {
+        "file": "sounds/commencing-shock-therapy.mp3",
+        "label": "Commencing shock therapy",
+        "sha256": "8d27f07c2595c6946fb8a5ce4976518813986f1635e5d79b540e0f0673c74952"
+      },
+      {
+        "file": "sounds/completing-circuit.mp3",
+        "label": "Completing circuit",
+        "sha256": "f002c38d0664a8eeb5824b0e7f75f02d8d1bf3300c3a94249db04b282eb64391"
+      },
+      {
+        "file": "sounds/deconstructing.mp3",
+        "label": "Deconstructing",
+        "sha256": "7a828f3a836c6f189947a67e9a4b3ff4097b6cdedcc7058762186e76522f485c"
+      },
+      {
+        "file": "sounds/eliminate-them.mp3",
+        "label": "Eliminate them",
+        "sha256": "153be71df6a1fc6d7f3497c3b24ca982829261b547b4d877c057e7d4861a8a6d"
+      },
+      {
+        "file": "sounds/encountering-enemy.mp3",
+        "label": "Encountering enemy",
+        "sha256": "8e059b32bfb29864c16de9038aef367ec6d747ac1347de72fb168b023ca4e3c7"
+      },
+      {
+        "file": "sounds/enemy-sighted.mp3",
+        "label": "Enemy sighted",
+        "sha256": "2cdab8ff1c6373e536a6f6e428a50c2119c2acbf790fe2b8245cdd48f076c29f"
+      },
+      {
+        "file": "sounds/enemy-spotted.mp3",
+        "label": "Enemy spotted",
+        "sha256": "c4eb974cf330b98f190c6fcecccbe697b207fe5944bf65cc7f69f6ee691fa986"
+      },
+      {
+        "file": "sounds/a-little-c-4-knocking-at-your-door.mp3",
+        "label": "A little C4 knocking at your door",
+        "sha256": "59e1e2f6d0bb852c439ea59d70ac83c9da8fb1f7c0df35598bb3add352e367b8"
+      },
+      {
+        "file": "sounds/a-little-flak.mp3",
+        "label": "A little flak",
+        "sha256": "e36267ca20c09a5e915d0d641a289b7599b6109ca7d7f88b1c1aee7650d5e81c"
+      },
+      {
+        "file": "sounds/channel-clear.mp3",
+        "label": "Channel clear",
+        "sha256": "e59de3cb9f67581e3b2e8d19d5a3d5738aa1f1c1732ae9b28bbbdac35ad122bf"
+      },
+      {
+        "file": "sounds/clear-out-the-place.mp3",
+        "label": "Clear out the place",
+        "sha256": "dec2e8c29b280e206ac06bfacbe9353830fe3cc4aa836e95fea7732c4ed8254b"
+      },
+      {
+        "file": "sounds/close-and-fire.mp3",
+        "label": "Close and fire",
+        "sha256": "ee60cc747fb8a829a043d829b6575f2ca00b08ec329f6dcd9424811e602482ce"
+      },
+      {
+        "file": "sounds/clouds-of-death.mp3",
+        "label": "Clouds of death",
+        "sha256": "db192ce5737d55d76ce7dd847b73c98b26e8009c58003cbbea80274923cc5cd0"
+      },
+      {
+        "file": "sounds/cutting-him-down.mp3",
+        "label": "Cutting him down",
+        "sha256": "7e5361e82c4df720a0e8e550d75b3727afb5c1111763f0c0d5f9f09f917a3963"
+      },
+      {
+        "file": "sounds/ememy-in-my-sights.mp3",
+        "label": "Enemy in my sights",
+        "sha256": "77264f700753745bd99973742c433e92c79e7238eace89bcbd9f095f7e5a718a"
+      },
+      {
+        "file": "sounds/fire-on-site.mp3",
+        "label": "Fire on site",
+        "sha256": "6384c330b67ec39ff5e1111fed998a54b75ff35bb859045ff956569fcb722bdf"
+      },
+      {
+        "file": "sounds/fire-zone-confirmed.mp3",
+        "label": "Fire zone confirmed",
+        "sha256": "dbaed3c55231a53b5c108b08b7e762ffd111c99fecdc5f7ed2a3ed4f46de577b"
+      },
+      {
+        "file": "sounds/flak-attack.mp3",
+        "label": "Flak attack",
+        "sha256": "40ac83af789726a1159b487f11703e7f1b6d898b8c8c8947eaed8a30c9c1e005"
+      },
+      {
+        "file": "sounds/got-a-clear-view-sir.mp3",
+        "label": "Got a clear view sir",
+        "sha256": "98a7513c77cbf0da727c8034524c655cba1496f0219abcd166df65c00cd5e5d9"
+      },
+      {
+        "file": "sounds/he-s-a-threat.mp3",
+        "label": "He's a threat",
+        "sha256": "a3f32ab2d621a4b4ac9daa9fd5b1c6b8ddff7d977c1a9913ab50dd169200bc74"
+      },
+      {
+        "file": "sounds/he-s-got-no-place-to-hide.mp3",
+        "label": "He's got no place to hide",
+        "sha256": "c51dc911916a3934bfcd3f71a3364b3559111d7b4e0095c08895b102f1e5a2bc"
+      },
+      {
+        "file": "sounds/he-s-in-my-scope.mp3",
+        "label": "He's in my scope",
+        "sha256": "d46b36949a86c2c40a80db77caa195bf2d60f0e818df5533895643ee850a654d"
+      },
+      {
+        "file": "sounds/i-can-see-him.mp3",
+        "label": "I can see him",
+        "sha256": "a809f78168fe2525d770a665105ae8b290361eaf41ac07d2f20f2891bed2463c"
+      },
+      {
+        "file": "sounds/i-see-him.mp3",
+        "label": "I see him",
+        "sha256": "d6291bef49ebfe62149469b2bc59a607bf65fd3e23e2015f94d2070407894fae"
+      },
+      {
+        "file": "sounds/just-get-me-close-enough.mp3",
+        "label": "Just get me close enough",
+        "sha256": "f4763037383e4d9194923d52ab9c91ebc9f1e912bb0efeb85a83fb928caf134f"
+      },
+      {
+        "file": "sounds/just-give-me-a-clear-view.mp3",
+        "label": "Just give me a clear view",
+        "sha256": "38dbdcea27af410c5ee668968fbec971a3ed497770de2bee4714b851771e1faa"
+      },
+      {
+        "file": "sounds/let-s-get-it-on.mp3",
+        "label": "Let's get it on",
+        "sha256": "9017c4e679989d27ee71893e1d95b5b2a37a1cc2a81f36e94d3dc76cf65f2f4f"
+      },
+      {
+        "file": "sounds/let-s-heat-them-up.mp3",
+        "label": "Let's heat them up",
+        "sha256": "8b59032e70e09282061a4edaf32ed1240037e4f846be64c6858d85fed76c8904"
+      },
+      {
+        "file": "sounds/let-s-make-a-delivery.mp3",
+        "label": "Let's make a delivery",
+        "sha256": "b04c03e9c42b94f9e57bb839ecc5624b0964a69e4995d524749383c06759d89f"
+      },
+      {
+        "file": "sounds/let-s-make-an-oasis-of-death.mp3",
+        "label": "Let's make an oasis of death",
+        "sha256": "e72b7da0b265f81780c5dc3e3d9a1e270c0d8f04603c4a7452a9cd08406437ad"
+      },
+      {
+        "file": "sounds/let-s-take-him-out.mp3",
+        "label": "Let's take him out",
+        "sha256": "0a1f8cf495774b2bc971a636afe429983efa177278f2612c4b64f7eb213f74e0"
+      },
+      {
+        "file": "sounds/let-the-juice-flow.mp3",
+        "label": "Let the juice flow",
+        "sha256": "1e8bcc3da51486479607129652424913d382c90732c22b5605ddf713f2dfc0be"
+      },
+      {
+        "file": "sounds/make-it-glow.mp3",
+        "label": "Make it glow",
+        "sha256": "992fe6d7cf89a34837c92c829686402491d24184803e6dbddb98bdcd109a1b6c"
+      },
+      {
+        "file": "sounds/mercury-rising.mp3",
+        "label": "Mercury rising",
+        "sha256": "db8f44989baa81de9ba75a102353aee2443c9ac74d78085885039a70cbda5c7a"
+      },
+      {
+        "file": "sounds/ridin-high.mp3",
+        "label": "Ridin' high",
+        "sha256": "8dde77557105a413b8ec7bd902a68450395acb83773eefa6b8bb70c8f7ead882"
+      },
+      {
+        "file": "sounds/rockets-in-the-sky.mp3",
+        "label": "Rockets in the sky",
+        "sha256": "7bc9de3269c9ed0f0f9c2adfd4b802dc47e6ee929e356428de73d38110911c30"
+      },
+      {
+        "file": "sounds/rudder-set-for-new-heading.mp3",
+        "label": "Rudder set for new heading",
+        "sha256": "40f37c66951068f52b781b166d365c8527088cdf8c5167849e77a9055d0b202f"
+      },
+      {
+        "file": "sounds/scanning-perimeter.mp3",
+        "label": "Scanning perimeter",
+        "sha256": "591e0b2cc4fa24889579a30137cc9d4ce252ee43dccb2d08e7be13ab05a0fdea"
+      },
+      {
+        "file": "sounds/scorched-earth.mp3",
+        "label": "Scorched earth",
+        "sha256": "e1c6a46c9cfd8054f0ea455622304c260a795d7f3343e6d3ef6fc295366ab6d5"
+      },
+      {
+        "file": "sounds/securing-position.mp3",
+        "label": "Securing position",
+        "sha256": "caae2ab809f2267404a647f07669759a1ce3ec24fc1ad3d346efc9dd15b684f8"
+      },
+      {
+        "file": "sounds/securing-the-area.mp3",
+        "label": "Securing the area",
+        "sha256": "21b7931968ea0ba163491f4af8a5afa20751b1e2b6f98953fe9278aa2aad1882"
+      },
+      {
+        "file": "sounds/setting-new-course.mp3",
+        "label": "Setting new course",
+        "sha256": "10bf1790933e46547743dca0d1469a994116570ce8e9078218e826258f04cabb"
+      },
+      {
+        "file": "sounds/settling-in.mp3",
+        "label": "Settling in",
+        "sha256": "6746ced01985b0e6a58ed5f35cf96379f0e551d34e4c31736195a46f392ad478"
+      },
+      {
+        "file": "sounds/she-doesn-t-belong-here.mp3",
+        "label": "She doesn't belong here",
+        "sha256": "6b7147d78967367621b3df75067c781b49cd71c166198fb077ebb784b8ee9f6e"
+      },
+      {
+        "file": "sounds/shoot-to-kill.mp3",
+        "label": "Shoot to kill",
+        "sha256": "d092912c4228248246430e70b845510a9aa418a5d2414f08ec21947f649b5c3e"
+      },
+      {
+        "file": "sounds/special-delivery.mp3",
+        "label": "Special delivery",
+        "sha256": "7941f8f759a012be2063e03d3fdc8038c45b8326619b5b7987564bc5210007aa"
+      },
+      {
+        "file": "sounds/speed-to-full.mp3",
+        "label": "Speed to full",
+        "sha256": "cc71259a4cc04ea2d369bf5801ebb9a1295c926164074e5f4c8e72a3ede75c51"
+      },
+      {
+        "file": "sounds/spread-the-doom.mp3",
+        "label": "Spread the doom",
+        "sha256": "ab0fb698dabf8fbac70ffb29983a3bfec5021f8476d7e984f3f7f7fd5448abfa"
+      },
+      {
+        "file": "sounds/steady-as-she-goes.mp3",
+        "label": "Steady as she goes",
+        "sha256": "af8bb275ef66bdb2593a9cb75ad024a6d72c5de282781f3772d4f840dcc09404"
+      },
+      {
+        "file": "sounds/studying-blueprints.mp3",
+        "label": "Studying blueprints",
+        "sha256": "02bdb9aa5adb49eec378b36ec33151e88ea011434f2e36dc0fd4f8d1646700e7"
+      },
+      {
+        "file": "sounds/surging-forward.mp3",
+        "label": "Surging forward",
+        "sha256": "c76029e6c682103304a60f65b912f228be71bdfea3d5a39bd473751797d83502"
+      },
+      {
+        "file": "sounds/tagged-for-extinction.mp3",
+        "label": "Tagged for extinction",
+        "sha256": "73fd4cfcceaa46c4079e63d47ea3249661b31573a3aa7610a8f3c8cdd203b51f"
+      },
+      {
+        "file": "sounds/taking-him-out.mp3",
+        "label": "Taking him out",
+        "sha256": "380f683bb71d1c5bc68bd1c8e7e53a95fefd471888b7d42baed0751fb14f72a1"
+      },
+      {
+        "file": "sounds/target-sighted.mp3",
+        "label": "Target sighted",
+        "sha256": "8d076edf37a3bfcee49630e369ed611764b746a4893a182ef84caa2ecb5e4798"
+      },
+      {
+        "file": "sounds/target-sighted_1.mp3",
+        "label": "Target sighted (alternate)",
+        "sha256": "3e4421f66acffa9ee109018a913311216589515d75b332a7e407eb079384cd7d"
+      },
+      {
+        "file": "sounds/the-mind-is-quicker-than-the-eye.mp3",
+        "label": "The mind is quicker than the eye",
+        "sha256": "f2f5219b7088a626f6ac3047ce98a8a077cd8fb1e18626697c2f07e297c74551"
+      },
+      {
+        "file": "sounds/they-won-t-see-us-coming.mp3",
+        "label": "They won't see us coming",
+        "sha256": "2ca8fa0346764dcf9e3c07625ed834f05ca3573effc37d6740704d955f27b5be"
+      },
+      {
+        "file": "sounds/thrusters-engaged.mp3",
+        "label": "Thrusters engaged",
+        "sha256": "57efb96ac6d85c8b18de92e2665a8685fa040ebc7882e624fa93ca2d4559abc6"
+      },
+      {
+        "file": "sounds/tour-underway.mp3",
+        "label": "Tour underway",
+        "sha256": "d2ef39e77b3aa958f5b7188fcf69bb7d6040a6dc4511cbddd72c0f9787d1e375"
+      },
+      {
+        "file": "sounds/traitors-must-be-eliminated.mp3",
+        "label": "Traitors must be eliminated",
+        "sha256": "dd35351ac3319c8a94c271a0cb995b4c90b77fbc9bf65bc7cee4df1ec0295fef"
+      },
+      {
+        "file": "sounds/undercover.mp3",
+        "label": "Undercover",
+        "sha256": "ed56623f35a2f0e7adc87fe8cbcc4208891bcd38489697b80a018d617dcbe733"
+      },
+      {
+        "file": "sounds/up-and-over.mp3",
+        "label": "Up and over",
+        "sha256": "21bd0fc88c32e1ab36c79d56d5a461d071515fee7e21ef686a23577a6000b7cb"
+      },
+      {
+        "file": "sounds/visibility-clear.mp3",
+        "label": "Visibility clear",
+        "sha256": "f9cde01e359dd19e7da13fdd1e878086b2840e0f837ede86bcbe9c46a14c5a92"
+      },
+      {
+        "file": "sounds/we-have-em-on-radar.mp3",
+        "label": "We have 'em on radar",
+        "sha256": "ddd26c1183c4ba00ea95ac27520097e4a51c4bb1d3d3e404e0b516dcb2b4bc29"
+      },
+      {
+        "file": "sounds/we-re-going-in.mp3",
+        "label": "We're going in",
+        "sha256": "b94f232c8c1c9fe0fe40a6f7484f12e81ba183dfbcc133ad22f91533eb8161fb"
+      }
+    ],
+    "task.complete": [
+      {
+        "file": "sounds/cha-ching.mp3",
+        "label": "Cha-ching",
+        "sha256": "35bc9ebcc04a71f0f8c4b43f5e596056bd91b198ef39fccc6983f21c619f631a"
+      },
+      {
+        "file": "sounds/he-s-fried.mp3",
+        "label": "He's fried",
+        "sha256": "1f926125a2428fb93b076caa4e169c0f80cfa22001c709457c5cb88e381095b2"
+      },
+      {
+        "file": "sounds/he-s-a-dead-man.mp3",
+        "label": "He's a dead man",
+        "sha256": "dff529271b4860d3c46ffb71b826febcd27173874a4a68565cf25f8b5a58f809"
+      },
+      {
+        "file": "sounds/he-belongs-to-us.mp3",
+        "label": "He belongs to us",
+        "sha256": "55956096af4fb157362db8af7fde1e079e694ecb442c8933cb02160dc0675801"
+      },
+      {
+        "file": "sounds/i-got-him.mp3",
+        "label": "I got him",
+        "sha256": "b2535000dfd0bcccdbc91ec2f2b5023dd9d720ea9e5ab2c35d3f6f3e9923ef0c"
+      },
+      {
+        "file": "sounds/i-got-him_1.mp3",
+        "label": "I got him (alternate)",
+        "sha256": "388796acdbd81c6e54e7246ecf7bc9f0ea2a1b6d19825d9ae5b41795c259c6ff"
+      },
+      {
+        "file": "sounds/adios-amigos.mp3",
+        "label": "Adios amigos",
+        "sha256": "a086d971503a4dadc7343ae02d1bf897917f2da0c11323bbe1d6aa934037113f"
+      },
+      {
+        "file": "sounds/it-will-be-a-smoking-crater.mp3",
+        "label": "It will be a smoking crater",
+        "sha256": "8b82fa092fef16325bf180675b0e503606cd16310f66973895980cfa04b7e273"
+      },
+      {
+        "file": "sounds/it-will-be-a-silent-spring.mp3",
+        "label": "It will be a silent spring",
+        "sha256": "3b9364f911c2cb83deae679f4f467a3f1cd8576e3d1b78eff459b913701d2a9d"
+      },
+      {
+        "file": "sounds/kaboom.mp3",
+        "label": "Kaboom",
+        "sha256": "fcb8ef9ac798ebea6969d2474a2aad774d3267ed4bd17da32acdb8979c6a4996"
+      },
+      {
+        "file": "sounds/never-existed.mp3",
+        "label": "Never existed",
+        "sha256": "b5f414210826a6fecf248dc55d437645ae43b981a09d00ea7d364e6a2ec6e4a6"
+      },
+      {
+        "file": "sounds/no-witnesses.mp3",
+        "label": "No witnesses",
+        "sha256": "a295a9b01d49d1a8cace556943817bd28b77dd48ae556f5fcc5a00bfe5682be6"
+      },
+      {
+        "file": "sounds/easy-target.mp3",
+        "label": "Easy target",
+        "sha256": "583ead01b9996c2bab08df4f57181eb814b1d5e22d27c85df12ab83970f8220d"
+      },
+      {
+        "file": "sounds/reinforcements.mp3",
+        "label": "Reinforcements",
+        "sha256": "f700b5aca8d3ad16766af3cc91e00c5d3355b8d3dc0393d352ea9fc028a84da3"
+      },
+      {
+        "file": "sounds/removing.mp3",
+        "label": "Removing",
+        "sha256": "17ac9b03c8c1e4dd7e6eb96ecfe42385706d62e8a82fcd2b60b90b92d83d354f"
+      },
+      {
+        "file": "sounds/there-goes-the-neighborhood.mp3",
+        "label": "There goes the neighborhood",
+        "sha256": "f1e743a6b957bd8574a710ba2319eb465cc48732635044c3871f022d84fd9d60"
+      },
+      {
+        "file": "sounds/there-s-no-resistance.mp3",
+        "label": "There's no resistance",
+        "sha256": "5b0543134802a2512bcaa4e4a1a6f6bb82a276e8658c9c6057395dd36b1ffca3"
+      },
+      {
+        "file": "sounds/they-re-history.mp3",
+        "label": "They're history",
+        "sha256": "335b7f4f28b5a856d6523723cca114afd6b17db16ffde9743226a95ff8c72aa6"
+      },
+      {
+        "file": "sounds/this-is-too-easy.mp3",
+        "label": "This is too easy",
+        "sha256": "3bcec5e2a71b2115198887cdaa74fa69c256327c5bd492d6ea30f8e587a26879"
+      },
+      {
+        "file": "sounds/this-will-be-messy.mp3",
+        "label": "This will be messy",
+        "sha256": "b1794eabd7a0004265442746032fb0276003ecb52de4beed76fa96fadc9ad5e5"
+      },
+      {
+        "file": "sounds/we-will-bury-them.mp3",
+        "label": "We will bury them",
+        "sha256": "7f8245eaa0b4ad259d478f31256d31d41c6e543771fb8efcec1a26b40367d53e"
+      },
+      {
+        "file": "sounds/who-s-your-daddy.mp3",
+        "label": "Who's your daddy",
+        "sha256": "c0f7c5e85878f190dc731a73bce83d42b2d14ba826328555152e7270e5f9dd50"
+      },
+      {
+        "file": "sounds/without-a-trace.mp3",
+        "label": "Without a trace",
+        "sha256": "5a40849c9b7728489102b4244c511e825736a8466caa689c171c6dd7ec48f2f8"
+      }
+    ],
+    "task.error": [
+      {
+        "file": "sounds/bail-out.mp3",
+        "label": "Bail out",
+        "sha256": "a3968e04e7c4cf5a08d733db2d122f83dbf071dc84e4b5dad5495b7dcc08ad52"
+      },
+      {
+        "file": "sounds/bail-out_1.mp3",
+        "label": "Bail out (alternate)",
+        "sha256": "780587ef6c04e83a9f5f89f1f07ee58c7c5c2dd7a6a3a2bc80b33a70686f8295"
+      },
+      {
+        "file": "sounds/eject-eject.mp3",
+        "label": "Eject eject",
+        "sha256": "b9bf49cd155714a4dd4519d166b237582932005e9ad97aabb557f13d64ab4652"
+      },
+      {
+        "file": "sounds/eject-eject_1.mp3",
+        "label": "Eject eject (alternate)",
+        "sha256": "db4cfea3e79c7259f9c7b933022216362da2b7d40cdec23b664316013d58ed41"
+      },
+      {
+        "file": "sounds/get-me-outta-here.mp3",
+        "label": "Get me outta here",
+        "sha256": "e44c60c5331e172c92bd5093494124e2f9d6073b7919bfa3421725cd7141a850"
+      },
+      {
+        "file": "sounds/get-me-outta-here_1.mp3",
+        "label": "Get me outta here (alternate)",
+        "sha256": "eadc8c46948c88e136268bf91125a2172edd797517fc54f70671fe8d60c0c5a1"
+      },
+      {
+        "file": "sounds/going-down.mp3",
+        "label": "Going down",
+        "sha256": "c4bfb8e7e7c910e454acb19202da3ff1ef1dc0f2f62c86008849a1f6687b798f"
+      },
+      {
+        "file": "sounds/i-m-hit.mp3",
+        "label": "I'm hit",
+        "sha256": "f0647f6d1deb63ad6f7bf3938a47fd6f33da5039fad636103a16cf03909dab54"
+      },
+      {
+        "file": "sounds/i-m-losing-compression.mp3",
+        "label": "I'm losing compression",
+        "sha256": "70380ebb6b78b14ae4e1d0ad96f8da73057ef4492d5e62a649de8808dfed4048"
+      },
+      {
+        "file": "sounds/mayday-mayday.mp3",
+        "label": "Mayday mayday",
+        "sha256": "f0d7998f4c339af788d8041581628e957f3ad5ebb8850f1df5b28fbfcaabac2b"
+      },
+      {
+        "file": "sounds/mommy.mp3",
+        "label": "Mommy",
+        "sha256": "e415776dd4e10e168d1fbe83fce785526f8b1ae8eb59142b87737fc36ec581de"
+      },
+      {
+        "file": "sounds/my-rocket-s-hit.mp3",
+        "label": "My rocket's hit",
+        "sha256": "a41ff8427c48f32f971687a259aae1c9e7a4dc6a7d06daea22386aa5a46bf831"
+      },
+      {
+        "file": "sounds/we-re-losing-altitude.mp3",
+        "label": "We're losing altitude",
+        "sha256": "9fdc0056af40f434dc3503f8ca224de470523d3521829634126f5c9245c0de3c"
+      },
+      {
+        "file": "sounds/i-need-support.mp3",
+        "label": "I need support",
+        "sha256": "e6fbbd2a9c5db505021128dafb06f1fc7a46f54fff5e812e5c4fb0bc1624768b"
+      },
+      {
+        "file": "sounds/cover-me.mp3",
+        "label": "Cover me",
+        "sha256": "8585fd4c8582854b2ac7a4848f8dbc4485591af57bb682a4a806d525809ae283"
+      },
+      {
+        "file": "sounds/cover-me_1.mp3",
+        "label": "Cover me (alternate)",
+        "sha256": "9248b5c452d4c9b55794bc1f3a993ff32ba7e433eeb08fd5f5cc05c42b74360e"
+      },
+      {
+        "file": "sounds/help-me-romanov.mp3",
+        "label": "Help me Romanov",
+        "sha256": "010aec4f637ca1e9a9511b06c45e3607e835f522b2abc8ca5df54e57f8678b70"
+      },
+      {
+        "file": "sounds/lz-is-hot.mp3",
+        "label": "LZ is hot",
+        "sha256": "fe375b7d333e8870dc31dca8cb2283529e82b42e616fbb93de1e79f758296996"
+      },
+      {
+        "file": "sounds/i-m-being-bushwacked.mp3",
+        "label": "I'm being bushwacked",
+        "sha256": "82e11c7493f1c9880f12cf4930ad3f79d0404ea96049bf19568acae640f4bd74"
+      },
+      {
+        "file": "sounds/i-ve-been-discovered.mp3",
+        "label": "I've been discovered",
+        "sha256": "77899318fd51af6433f754dafa7a3e062e31ab69e191d53e539ba3e9993d608c"
+      },
+      {
+        "file": "sounds/i-ve-been-spotted.mp3",
+        "label": "I've been spotted",
+        "sha256": "602ade21582fa32bc199ed78da84e8143ccbbbb387eb9eb8d66bf9d165e93f56"
+      },
+      {
+        "file": "sounds/hey-cut-it-out.mp3",
+        "label": "Hey cut it out",
+        "sha256": "02d98405540d6e2e94478a81bcd0ce4701ddfc53c637fb817bb063f3dd8c25de"
+      },
+      {
+        "file": "sounds/run-for-cover.mp3",
+        "label": "Run for cover",
+        "sha256": "84c7349aac34afbebc13f2acc82c1e57ad6fceb1b9419852a7ec3ce09913a6bc"
+      },
+      {
+        "file": "sounds/she-s-going-to-blow.mp3",
+        "label": "She's going to blow",
+        "sha256": "63eca3b5a7850c9da304ebb79372db01d2d241e83551fd18ea5bce70c6860c49"
+      },
+      {
+        "file": "sounds/the-end-is-near.mp3",
+        "label": "The end is near",
+        "sha256": "2538847271e20278d6e1e2f022e2b473936da76255e4853bc54eaee9b539b164"
+      },
+      {
+        "file": "sounds/there-s-too-much-flak.mp3",
+        "label": "There's too much flak",
+        "sha256": "9c6421d5c308b3a986ecb7c03781725b8971261323f2dfef4b3dd4e7b8459131"
+      },
+      {
+        "file": "sounds/they-found-me-out.mp3",
+        "label": "They found me out",
+        "sha256": "a3006b9531400740aecd5fda8ade960d9247a86bb71b734adeb4b0ed28ba38bd"
+      },
+      {
+        "file": "sounds/they-re-shooting-me.mp3",
+        "label": "They're shooting me",
+        "sha256": "b0626653feec9bf429fb5c455468325d61d42706ae80b5bb643792acbe6fda34"
+      },
+      {
+        "file": "sounds/varmit-shot-me.mp3",
+        "label": "Varmit shot me",
+        "sha256": "1ebf849241ba148b5b2c2fa8e26e8b4aaf76c0af7f488c19707fad5d8926ba8d"
+      },
+      {
+        "file": "sounds/watch-my-6.mp3",
+        "label": "Watch my 6",
+        "sha256": "3e85fc1c34154c5152c219d5b1e87b94ecb5ee6d18579104371297d2c4f299ef"
+      },
+      {
+        "file": "sounds/we-are-being-attacked.mp3",
+        "label": "We are being attacked",
+        "sha256": "a342b04e8cea9b913770eca633c62707d70c38a1676d19a6fc1bbba2ee4260c8"
+      },
+      {
+        "file": "sounds/we-re-being-attacked.mp3",
+        "label": "We're being attacked",
+        "sha256": "fad9b5b9ecd0f5317980e120538564aef49b9c8fba278441b3e13fc2cac3ebb6"
+      },
+      {
+        "file": "sounds/we-re-going-down.mp3",
+        "label": "We're going down",
+        "sha256": "110f8fb78557852b788aedd4a5d5eddbc113d98e7e55d7ce902bab59d320ea2b"
+      },
+      {
+        "file": "sounds/we-re-going-down_1.mp3",
+        "label": "We're going down (alternate)",
+        "sha256": "4cde6cb028c82ecef91723009448b496c7b40fd2023a79286162bc3a9459a715"
+      },
+      {
+        "file": "sounds/we-re-pinned-down.mp3",
+        "label": "We're pinned down",
+        "sha256": "55822177ed80ef7e4e023d490c1373544e3cd7933311ee233aed4d072641607a"
+      }
+    ],
+    "input.required": [
+      {
+        "file": "sounds/orders.mp3",
+        "label": "Orders",
+        "sha256": "ae10f06b70bfd7986928347155fb429e438194fc26953ccf88be12998d3e7498"
+      },
+      {
+        "file": "sounds/orders-comrade.mp3",
+        "label": "Orders comrade",
+        "sha256": "b27ce66009ce92dcc063611cdfadb8150f33608abcf6a2d7e66a6a3eb737d2f1"
+      },
+      {
+        "file": "sounds/mission-sir.mp3",
+        "label": "Mission sir",
+        "sha256": "8cd28be4d4ee9f389b8c330669db29c991a44a83e77f006c59258d1e9091ce87"
+      },
+      {
+        "file": "sounds/give-me-a-target.mp3",
+        "label": "Give me a target",
+        "sha256": "93b840cde45241a3657ae9432ed3b7a582eb2cf3100eba780858348cfc57554f"
+      },
+      {
+        "file": "sounds/give-me-a-job.mp3",
+        "label": "Give me a job",
+        "sha256": "34d072ab583b5aeb1e07f68f34f9277503b1e0a6525a9c22dcdfea811dcd1131"
+      },
+      {
+        "file": "sounds/give-me-a-plan.mp3",
+        "label": "Give me a plan",
+        "sha256": "ed9cd0dc46c5312bf74b28face92d433c53f7f1df0b7a6422aaca3ba57ff3c98"
+      },
+      {
+        "file": "sounds/how-about-a-target.mp3",
+        "label": "How about a target",
+        "sha256": "3329fba1eca26abfd1632ca15772688b337f7ba5687da6e417f0bd7b992be94e"
+      },
+      {
+        "file": "sounds/how-about-some-action.mp3",
+        "label": "How about some action",
+        "sha256": "f5e29b30beb6a0f91a797904afc47f2f3095ced7fa2c586d04e1a86ebbfd0b01"
+      },
+      {
+        "file": "sounds/how-about-some-action_1.mp3",
+        "label": "How about some action (alternate)",
+        "sha256": "72c9961f79b5cf8dcf7f74a336463466bd1275b099e6d3ffbe2270777b32cb17"
+      },
+      {
+        "file": "sounds/pick-a-spot.mp3",
+        "label": "Pick a spot",
+        "sha256": "6ade034d27754c30a548ff4960745d79c217ac7868d8dffaa0e1f01928819344"
+      },
+      {
+        "file": "sounds/need-a-lift.mp3",
+        "label": "Need a lift",
+        "sha256": "97d0c0e44a37a3d9b71f47889943e30f5e33d917fb1ff0aa5b0a64df298a280c"
+      },
+      {
+        "file": "sounds/need-an-escort.mp3",
+        "label": "Need an escort",
+        "sha256": "43b94ed01fe96d1bf837cbf6b7fac625302a73e4f99c81cc2298a1a52775fb7a"
+      },
+      {
+        "file": "sounds/waiting-orders.mp3",
+        "label": "Waiting orders",
+        "sha256": "ccc9726432c0d7b045510213d80e8e54cc380fbff5054758d3608743be572832"
+      },
+      {
+        "file": "sounds/waiting-orders_1.mp3",
+        "label": "Waiting orders (alternate)",
+        "sha256": "e62f1b80e1723d5d41262c9e5efd5eade7b249a625a0117d74097c70b8bb986a"
+      },
+      {
+        "file": "sounds/show-me-the-way.mp3",
+        "label": "Show me the way",
+        "sha256": "39e0ad6f1ccfae2f669159a104be80698876a284042385b1a089fff02e5dbbe4"
+      },
+      {
+        "file": "sounds/what-are-your-conditions.mp3",
+        "label": "What are your conditions",
+        "sha256": "dafdc254add11e547044648ae7a3bcf631d6cb1a3a7bc9b751e5d7c8366f87ec"
+      },
+      {
+        "file": "sounds/what-do-you-want.mp3",
+        "label": "What do you want",
+        "sha256": "fd93d4c648480123679333ea6885ba0c04c19484c2c6b0928809aff6220e23cb"
+      },
+      {
+        "file": "sounds/what-is-it.mp3",
+        "label": "What is it",
+        "sha256": "faee4d503d30d4e11fc8a2b5ad6ab635eb87658cddce41e2e65dba83115c40bb"
+      },
+      {
+        "file": "sounds/what-s-over-here.mp3",
+        "label": "What's over here",
+        "sha256": "32448cd4060b3263afb57fbf25bdd2b6a6f119dbc0e9d923859cdf70a37fa078"
+      },
+      {
+        "file": "sounds/what-s-your-clearance-level.mp3",
+        "label": "What's your clearance level",
+        "sha256": "dc92f98eaee7b0f246ea0f6cbdcff400e96db308cefcfb5ca7abf718383549fd"
+      },
+      {
+        "file": "sounds/what-s-your-request.mp3",
+        "label": "What's your request",
+        "sha256": "8b3e7b515d7c16facb1faf223855abc27fba2b934b1d70b46fa3e61078ca111c"
+      },
+      {
+        "file": "sounds/what-should-i-do.mp3",
+        "label": "What should I do",
+        "sha256": "fcd239326b9f0ddda81d0d38f8ff22985bc3f8e365cd53aba2fa30a5c210c2e8"
+      },
+      {
+        "file": "sounds/where-should-i-go.mp3",
+        "label": "Where should I go",
+        "sha256": "3089e8e122027b80813dfdf6358e7b34cf7e50ad9e3535055eb6f343298721db"
+      },
+      {
+        "file": "sounds/you-are-sure.mp3",
+        "label": "You are sure",
+        "sha256": "1d37bb04ab871aff229ebd0b16bf4e35013015f94cf100176df8cf948a84cc0a"
+      },
+      {
+        "file": "sounds/you-got-an-order.mp3",
+        "label": "You got an order",
+        "sha256": "2e5e646888259068b7a7675fdc4ba0259a5c6d9e42f7d91aef1da4230a8b924d"
+      },
+      {
+        "file": "sounds/your-mind-is-clear.mp3",
+        "label": "Your mind is clear",
+        "sha256": "958d7295f42816aa5138e8d0c0464d091c38a97daa0252cc92a6b466e11dea3a"
+      }
+    ],
+    "resource.limit": [
+      {
+        "file": "sounds/i-can-t-see-through-flak.mp3",
+        "label": "I can't see through flak",
+        "sha256": "d3d9dcf92211dd5dbb46783e04d2d15d4bb60fe8a0ec81ab2bac6079b8f33457"
+      },
+      {
+        "file": "sounds/need-a-repair.mp3",
+        "label": "Need a repair",
+        "sha256": "c0e35595dfd65ece671e2e8ecc137e71cb9b3e0888d312dae5f466e912d6f225"
+      },
+      {
+        "file": "sounds/we-will-have-the-power-up-in-30-seconds-sir.mp3",
+        "label": "We will have the power up in 30 seconds sir",
+        "sha256": "1e1cd3eca8b364212864c501bafc9d9edc4bdd60f93bf1a5de812881c777366e"
+      },
+      {
+        "file": "sounds/will-have-the-power-up-in-30-seconds-sir.mp3",
+        "label": "Will have the power up in 30 seconds sir",
+        "sha256": "2464c8d7df963041888b063108e248b5cb53cf5b45563c7372922f24fcc3f3e5"
+      }
+    ],
+    "user.spam": [
+      {
+        "file": "sounds/ahkakaka.mp3",
+        "label": "Ahkakaka",
+        "sha256": "f396c568e70c350639304a1a8ce6c46c78f32642c34181d38fea4fd8742d19cc"
+      },
+      {
+        "file": "sounds/are-you-kgb.mp3",
+        "label": "Are you KGB",
+        "sha256": "f5c3abd9b29eae372439f465808ec30b6ed01dc4d9b5dc802a0c4cc03bb6ac0a"
+      },
+      {
+        "file": "sounds/at-least-i-have-job.mp3",
+        "label": "At least I have job",
+        "sha256": "f4d909cbce69adef2321d8aa4b838725c1b5096e70a02f6f51e0b08060e486c0"
+      },
+      {
+        "file": "sounds/being-alone.mp3",
+        "label": "Being alone",
+        "sha256": "f989c2c5c902621873c9f054d24bbabd9693b831e99137a2b4b408871728caa8"
+      },
+      {
+        "file": "sounds/but-i-was-working.mp3",
+        "label": "But I was working",
+        "sha256": "a05a245d9476e6a3c0b687cbad8d2c19d6dc973bce0581e58f3dbdb2fb395def"
+      },
+      {
+        "file": "sounds/can-i-bring-my-friends.mp3",
+        "label": "Can I bring my friends",
+        "sha256": "de745ef4461502cc436a0606209a6b5d796c5137f26ab2ed014dd3dee75f9fab"
+      },
+      {
+        "file": "sounds/check-out-the-view.mp3",
+        "label": "Check out the view",
+        "sha256": "b190b2bbe24d32c5ff25c47f1bd16ce193efed52a9b5f9d7365e55038f38fceb"
+      },
+      {
+        "file": "sounds/do-i-have-to.mp3",
+        "label": "Do I have to",
+        "sha256": "3cc23e162361b61270ed5219345f1caf713ff68f36dda6b22a3ca4e28f93e4f5"
+      },
+      {
+        "file": "sounds/don-t-wait-up-for-me.mp3",
+        "label": "Don't wait up for me",
+        "sha256": "ed7e261be0eb8ef796e36eaa97afdd9d9069b4a963b0128c242cf8d859e288ea"
+      },
+      {
+        "file": "sounds/ehahahahahahah.mp3",
+        "label": "Ehahahahahahah",
+        "sha256": "ce199b8c3dc65c6b83f1c0cce24e4843c5255f64d3cf97135a9a550da6062a2a"
+      },
+      {
+        "file": "sounds/happy-birthday.mp3",
+        "label": "Happy birthday",
+        "sha256": "93979b7ef07988bde57a4a589536fd05d265c611f7e2a690e3571938ea72f000"
+      },
+      {
+        "file": "sounds/hey-partner.mp3",
+        "label": "Hey partner",
+        "sha256": "38e0db2bab7a3f9a9686ef72418e46a7dc2eb8eda4e0fef5cd1de330430e5b54"
+      },
+      {
+        "file": "sounds/huh.mp3",
+        "label": "Huh",
+        "sha256": "96c0bf3fe1287ef1df9e92cd802445221404118642a88cbfcaf4719f536a7a31"
+      },
+      {
+        "file": "sounds/i-aint-yeller.mp3",
+        "label": "I ain't yeller",
+        "sha256": "6ff9a79fdaf1e9755e112019fe6960efc41a504b6636ec118569eb74fb4ed5dc"
+      },
+      {
+        "file": "sounds/i-don-t-have-time-for-this.mp3",
+        "label": "I don't have time for this",
+        "sha256": "fbce49740083ed34771bccfea205629f02a57f0ab920978019e268644328f708"
+      },
+      {
+        "file": "sounds/i-just-bought-this-outfit.mp3",
+        "label": "I just bought this outfit",
+        "sha256": "ab39994538c10c50eae980f10521de0acbaec01983fc54643d43ecd375e6f301"
+      },
+      {
+        "file": "sounds/i-knew-this-would-happen.mp3",
+        "label": "I knew this would happen",
+        "sha256": "6a304b41eaea22d2465fce7e6a9f2bdd6e0c90ea5eda407328ca815a0de1ed68"
+      },
+      {
+        "file": "sounds/i-ll-be-late-for-bread-line.mp3",
+        "label": "I'll be late for bread line",
+        "sha256": "1cb3cd6dcec4914f68bf90e07d0af2f9caef73131d11542d24c0c1d87bb24478"
+      },
+      {
+        "file": "sounds/i-lost-a-bomb-do-you-have-it.mp3",
+        "label": "I lost a bomb, do you have it",
+        "sha256": "708813295e3ffd9c557b560fc92bb387cf3817752ada26973635c46190236ffb"
+      },
+      {
+        "file": "sounds/i-love-to-camp.mp3",
+        "label": "I love to camp",
+        "sha256": "d14d2a10f53e3758aa6ac2ac4812f5bb271269c8b49923ed89082de70b463d85"
+      },
+      {
+        "file": "sounds/i-m-cold.mp3",
+        "label": "I'm cold",
+        "sha256": "a02e5b2fb45c20bda5f8162414ee0c0c67133b83b178eb6f3a4a92cac0e897ae"
+      },
+      {
+        "file": "sounds/i-m-just-a-woman.mp3",
+        "label": "I'm just a woman",
+        "sha256": "7067f522373f9df2e1342c7beaa50e136a9af0785b9aafa6b854c6eb086844ac"
+      },
+      {
+        "file": "sounds/i-m-just-one-man.mp3",
+        "label": "I'm just one man",
+        "sha256": "0bd92ec805591e01459f7a348c17fce5e29ef9b52140863147b0561caa94a7b3"
+      },
+      {
+        "file": "sounds/i-was-only-kidding.mp3",
+        "label": "I was only kidding",
+        "sha256": "02518a1da7f2d993c04e7599813b7c67a1a663d83434ae8c7b29e9a5c7ee06b1"
+      },
+      {
+        "file": "sounds/i-won-t-be-late.mp3",
+        "label": "I won't be late",
+        "sha256": "592f67d3d7f9beb186b721272defa19e6d7ba62c9be4ad50bf2e0c810ea00906"
+      },
+      {
+        "file": "sounds/is-this-a-real-gun.mp3",
+        "label": "Is this a real gun",
+        "sha256": "d74da73ed22bc31bd740817001cee62bc6296868fd9fd1811f8355c9552732e0"
+      },
+      {
+        "file": "sounds/it-s-too-quiet-here.mp3",
+        "label": "It's too quiet here",
+        "sha256": "161595d5f114fe058be74d1ef29cfc377f4f02c59efcaf835727a492bea43dd0"
+      },
+      {
+        "file": "sounds/ivan-s-not-home.mp3",
+        "label": "Ivan's not home",
+        "sha256": "a672529318592aef3eacc2abccd839d0237a55df09d224168f96899d707a4890"
+      },
+      {
+        "file": "sounds/like-my-belt-buckle.mp3",
+        "label": "Like my belt buckle",
+        "sha256": "bf390163faa73cc7df648e81aae3b653a3c2d3816d18f97b14955670eef75282"
+      },
+      {
+        "file": "sounds/like-my-new-haircut.mp3",
+        "label": "Like my new haircut",
+        "sha256": "c71bd67afe36b9a4f27ff85f8268bf192344dcd5bc592c689b6e57ef79cd7534"
+      },
+      {
+        "file": "sounds/my-feet-hurt.mp3",
+        "label": "My feet hurt",
+        "sha256": "97a28b0a16b124224fa892eeca5483f6b8f06c97b78f60a839940a402f90c8d7"
+      },
+      {
+        "file": "sounds/no-rest-for-soviet-woman.mp3",
+        "label": "No rest for Soviet woman",
+        "sha256": "311335dbb0e10bf88578f650401948e3a6fadf6302c901ff348ca596aa7bb670"
+      },
+      {
+        "file": "sounds/shake-it-baby.mp3",
+        "label": "Shake it baby",
+        "sha256": "645313783197a2e2b03c5c231656bec6e02e99f11e89155a7328aa576f5cda95"
+      },
+      {
+        "file": "sounds/why-don-t-you-drive.mp3",
+        "label": "Why don't you drive",
+        "sha256": "0d318c7adaad404ae53b04fcbae43cd18d409755fd9f93fb059b9023b52b562a"
+      },
+      {
+        "file": "sounds/ayy.mp3",
+        "label": "Ayy",
+        "sha256": "cb4dc7165cd458d15190b81de8d3e0ad3d848ac9a615ccd15ee1213356ba04dd"
+      },
+      {
+        "file": "sounds/desolator-breathing.mp3",
+        "label": "Desolator breathing",
+        "sha256": "a0f45a56898942485a2803caaed2f2616431b6bca3e65b14f4bbbac9ca86b02d"
+      },
+      {
+        "file": "sounds/diggin-in.mp3",
+        "label": "Diggin' in",
+        "sha256": "606e50d73a53f3d2da2fbc1eb61e6cff6cd0ee8bbf30da838f8f3e09d2f45912"
+      },
+      {
+        "file": "sounds/don-t-play-with-matches.mp3",
+        "label": "Don't play with matches",
+        "sha256": "60a6045406f091a50dbe7dc6aceab7e22613ee17593c36167e082ffa6bd426ed"
+      },
+      {
+        "file": "sounds/eagle-squadron.mp3",
+        "label": "Eagle squadron",
+        "sha256": "aa157c4c70eeb90554f5711fd168152df853975303485ff90d550dca33f46f46"
+      },
+      {
+        "file": "sounds/fastest-gun-in-the-west.mp3",
+        "label": "Fastest gun in the west",
+        "sha256": "9730998ecde3fc01633e0c05682c1e09c18ed659a2b813f1a172c841de6058c9"
+      },
+      {
+        "file": "sounds/find-a-hot-spot.mp3",
+        "label": "Find a hot spot",
+        "sha256": "f9c8f30147f58b292a6e962f588de413f337cbc017b846eca709a546a001f3e6"
+      },
+      {
+        "file": "sounds/gi-cry.mp3",
+        "label": "GI cry",
+        "sha256": "f0c69a20d8721c6b84055ab0f85b3a713b1c399ddd81cb04ad3192fdc9e744ea"
+      },
+      {
+        "file": "sounds/gonna-die-in-ma-boots.mp3",
+        "label": "Gonna die in ma boots",
+        "sha256": "b30474a22fe4778a1a6dc614a73bd0a20c1d1f00fd427d42b7ecbdb521cae2c2"
+      },
+      {
+        "file": "sounds/got-a-steady-flow.mp3",
+        "label": "Got a steady flow",
+        "sha256": "d1a200aa7aa72990e95402f56d74858b0c8fdf8e25f59724d0ed98f8caa1bcdb"
+      },
+      {
+        "file": "sounds/got-the-plans-right-here.mp3",
+        "label": "Got the plans right here",
+        "sha256": "8fdbf549ef5ccb9d0a78be82baf745b0e91a8f2cb1deb0be28b6441841aff8ca"
+      },
+      {
+        "file": "sounds/ground-yourselves.mp3",
+        "label": "Ground yourselves",
+        "sha256": "b8a21e2846cfdb554c83421addadb99050e5fb10cb8dec35d407d486aea26e2e"
+      },
+      {
+        "file": "sounds/here-comes-the-sun.mp3",
+        "label": "Here comes the sun",
+        "sha256": "8bf278cc2873e4defd5a1b2929695776b527a0f41bc11ecfa9195bf1d695f8ed"
+      },
+      {
+        "file": "sounds/here-hold-this.mp3",
+        "label": "Here, hold this",
+        "sha256": "9e18a1d78344641f1d56cc78b2c54bb40b8563cb93a4a0ef4f657fda17b58c03"
+      },
+      {
+        "file": "sounds/here-s-a-hot-papaya.mp3",
+        "label": "Here's a hot papaya",
+        "sha256": "1136af125e1a7ece67dce166fe672adedb66e62ece923286e1a5f99881514445"
+      },
+      {
+        "file": "sounds/here-s-some-fancy-shootin.mp3",
+        "label": "Here's some fancy shootin'",
+        "sha256": "8241585ed530d8dd88e3ee828a2a02acc86359d7751d584790f1ac431f89508e"
+      },
+      {
+        "file": "sounds/his-mind-is-weak.mp3",
+        "label": "His mind is weak",
+        "sha256": "c4f648844cd03b8296f21e7e7493483e45a8f880bd42eb3a4b845e94598625ba"
+      },
+      {
+        "file": "sounds/how-about-a-swim.mp3",
+        "label": "How about a swim",
+        "sha256": "c7d20d899c41972b173de9268f4ff3b2a78f0a5c451aa748fdf33743e996f3fa"
+      },
+      {
+        "file": "sounds/i-am-unarmed.mp3",
+        "label": "I am unarmed",
+        "sha256": "63e3d6fac64d528555b94e85d44edf597654265786529ef6febb6f1e1ef60dbb"
+      },
+      {
+        "file": "sounds/i-can-go-anywhere.mp3",
+        "label": "I can go anywhere",
+        "sha256": "21186ac1927a49da193e474281ee83121d98da777d8d3f6ac945ae1d7f5ef5cc"
+      },
+      {
+        "file": "sounds/i-cannot-kiss-on-them.mp3",
+        "label": "I cannot kiss on them",
+        "sha256": "3295387560f3220316c287419212fb4f473982132c47dab9ec2fb3b9b3daf08c"
+      },
+      {
+        "file": "sounds/i-have-the-information.mp3",
+        "label": "I have the information",
+        "sha256": "9dc6e1fddf9e36ac680059c835578ed1dbad965858e0ca36c042297968405c19"
+      },
+      {
+        "file": "sounds/i-have-the-tools.mp3",
+        "label": "I have the tools",
+        "sha256": "df1c627f147bfdd7f09ae507c6e16ffd2a9e902b993b066449bd86c9c254db00"
+      },
+      {
+        "file": "sounds/i-know-your-thoughts.mp3",
+        "label": "I know your thoughts",
+        "sha256": "1bbe7626137e9f231d5e48981b536f3c241b64cb1c0b047fb03ae8c1bda24c33"
+      },
+      {
+        "file": "sounds/i-like-a-man-in-uniform.mp3",
+        "label": "I like a man in uniform",
+        "sha256": "63db2b818e435c2a034c3c69dd10602765924bdfb9b730bd244bfb216d21ed6e"
+      },
+      {
+        "file": "sounds/i-m-into-close.mp3",
+        "label": "I'm into close",
+        "sha256": "aee7928a2c91281b05cfa79efef5048615edf8f1fa7e619c4680dd69e4409fe4"
+      },
+      {
+        "file": "sounds/i-m-unarmed.mp3",
+        "label": "I'm unarmed",
+        "sha256": "032c785470a57aec21c9c6769e946a0fe8446b21592dec2aeb169ff6085f50f9"
+      },
+      {
+        "file": "sounds/i-ve-got-the-knowledge.mp3",
+        "label": "I've got the knowledge",
+        "sha256": "24f22c4db0784c4398ba11d42f062fa2dc85bfd82ddd28cc2a26e3189d49fb01"
+      },
+      {
+        "file": "sounds/it-is-safe.mp3",
+        "label": "It is safe",
+        "sha256": "4295284bd0b45e1b3d5153aa36d429e08a8e20b8d2514bd368928eee6e5fa220"
+      },
+      {
+        "file": "sounds/look-deeply-into-my-eyes.mp3",
+        "label": "Look deeply into my eyes",
+        "sha256": "4409c683f46f4648593b1bd9abf209182fd64bcee25426e2b04dcc067a77edef"
+      },
+      {
+        "file": "sounds/my-truck-is-loaded.mp3",
+        "label": "My truck is loaded",
+        "sha256": "097dcf906afa4f876856044eb0f37b10f7f93a3d8fabaa8c9a29b19781d188b4"
+      },
+      {
+        "file": "sounds/need-a-smuggler.mp3",
+        "label": "Need a smuggler",
+        "sha256": "644d25308835b8e7a1286057eff785d36c02478277ce3b2dfdb62e46b6b8f5fc"
+      },
+      {
+        "file": "sounds/one-way-trip.mp3",
+        "label": "One way trip",
+        "sha256": "7fabf52d552fc650e84a88747cf08e7d0fc6730db557015bc5605274493c3bcc"
+      },
+      {
+        "file": "sounds/predictable.mp3",
+        "label": "Predictable",
+        "sha256": "c5d13e3f30959dcb9360f760014b3da58d8669df4c64c65dc6407f7cbec6fa16"
+      },
+      {
+        "file": "sounds/select-menu-ra2.mp3",
+        "label": "Select menu RA2",
+        "sha256": "03739f961a809ad049f62df905fc8e3167885d3488a020cbc74312e8fe13c8cf"
+      },
+      {
+        "file": "sounds/take-me-back-to-havana.mp3",
+        "label": "Take me back to Havana",
+        "sha256": "a2b651a7088fa8e4ac207963a6038b98da272f05e99d5992348b105e85b0fd3c"
+      },
+      {
+        "file": "sounds/tanya-laugh.mp3",
+        "label": "Tanya laugh",
+        "sha256": "d1dd35468f9c97256f738a3682e41f7ecfd3fae88b47e75dc30cc75b0f3a2e3b"
+      },
+      {
+        "file": "sounds/this-gun-is-heavy.mp3",
+        "label": "This gun is heavy",
+        "sha256": "b695270605be72625b14ad6183e39cca1faa0db458de1ef4a6e9277c2eb3a52e"
+      },
+      {
+        "file": "sounds/this-is-scary.mp3",
+        "label": "This is scary",
+        "sha256": "8fce66e8b50d0a29a1c344e5fce63638623f19cad46ac8ddfa4fd90422579e1c"
+      },
+      {
+        "file": "sounds/time-for-a-showdown.mp3",
+        "label": "Time for a showdown",
+        "sha256": "48c6cc291e1f803560ff78e30838da54785cbac2acb083c2f5cb93968bd54a08"
+      },
+      {
+        "file": "sounds/watch-out-for-the-bumps.mp3",
+        "label": "Watch out for the bumps",
+        "sha256": "ffc2c3e09bc2c483ee9ce0ff9564ddd8c14d015778554cef0a800464293b427c"
+      },
+      {
+        "file": "sounds/we-must-revolt.mp3",
+        "label": "We must revolt",
+        "sha256": "8aa08b08183026ddf7f8cba396330b8e68fac0bc5aa82e58da56abdc1a4586a2"
+      },
+      {
+        "file": "sounds/westwood-proudly-presents-command-and-conquer.mp3",
+        "label": "Westwood proudly presents Command and Conquer",
+        "sha256": "d7ca9af5f682ee64003fd4065236e174099a9cee988786409718ef2f4c988bbe"
+      },
+      {
+        "file": "sounds/what-a-society.mp3",
+        "label": "What a society",
+        "sha256": "b11cb846c7696df8f07fcb93232f7f5904c3bd73f3cae687ef04399b376a5802"
+      },
+      {
+        "file": "sounds/where-s-my-horse.mp3",
+        "label": "Where's my horse",
+        "sha256": "22f6078d2138c09ad05aa90e967d0db10221c8522c1c0ec2ac158b44bc2e332d"
+      },
+      {
+        "file": "sounds/where-s-the-party.mp3",
+        "label": "Where's the party",
+        "sha256": "70fef1a1d81943a5074526afca28b49d87c57398f09c246aeef58c477a5933f8"
+      },
+      {
+        "file": "sounds/will-i-get-hurt.mp3",
+        "label": "Will I get hurt",
+        "sha256": "1d4c0174a66be4be5dae47d3c0d5576e5b3a9f9f6397c05733acdbf1373b6a64"
+      },
+      {
+        "file": "sounds/will-you-watch-my-children.mp3",
+        "label": "Will you watch my children",
+        "sha256": "18b022ea88a89b4f7411d5e06874509bc639a87b05d8a370943885f732920c55"
+      },
+      {
+        "file": "sounds/yeah-what-s-that.mp3",
+        "label": "Yeah, what's that",
+        "sha256": "57af307beb3136e5275e3fbbeafcb470f35382c279df81c17cad9fb0e76e9e08"
+      }
+    ],
+    "session.end": [
+      {
+        "file": "sounds/better-be-going.mp3",
+        "label": "Better be going",
+        "sha256": "f3304fe70982f0b66707756471e992dc2094f2aa73723df251a6ba95bda8bbb1"
+      },
+      {
+        "file": "sounds/let-s-get-outta-here.mp3",
+        "label": "Let's get outta here",
+        "sha256": "2030db9133ef7103ebd04229da1311ef63658226fe4a0a66f500b346c09fee00"
+      }
+    ]
+  }
+}
